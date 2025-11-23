@@ -1,7 +1,3 @@
-"""
-Абстрактный платёж и его реализации.
-"""
-
 from abc import ABC, abstractmethod
 from finance.card import Card
 from finance.exceptions import InsufficientFundsError, InvalidCVVError, InvalidPasswordError
@@ -11,6 +7,10 @@ if TYPE_CHECKING:
     from orders.order import Order
 
 
+## @brief Абстрактный базовый класс для всех видов платежей.
+#  @details Определяет общий интерфейс для выполнения оплаты заказа.
+#  Содержит проверку суммы и флаг успешности операции.
+#  Реализации должны переопределить метод execute().
 class Payment(ABC):
     def __init__(self, order: 'Order', amount: float):
         if amount <= 0:
@@ -24,6 +24,9 @@ class Payment(ABC):
         pass
 
 
+## @brief Наличный платёж за заказ.
+#  @details Простой способ оплаты наличными средствами.
+#  Проверяет, что переданная сумма покрывает полную стоимость заказа.
 class CashPayment(Payment):
     def execute(self) -> bool:
         if self.amount < self.order.get_total():
@@ -32,6 +35,10 @@ class CashPayment(Payment):
         return True
 
 
+## @brief Платёж с использованием банковской карты.
+#  @details Выполняет верификацию CVV, пароля и баланса перед списанием средств.
+#  Интегрируется с системой банковских счетов и логированием транзакций.
+#  Поддерживает онлайн-платежи с дополнительной защитой паролем.
 class CardPayment(Payment):
     def __init__(self, order: 'Order', amount: float, card: Card, cvv: str, password: str = None):
         super().__init__(order, amount)

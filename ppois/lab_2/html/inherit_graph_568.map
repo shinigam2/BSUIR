@@ -1,0 +1,31 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" title=" " alt="" coords="5,429,85,454"/>
+<area shape="rect" id="Node000001" href="$classcolorama_1_1tests_1_1ansi__test_1_1AnsiTest.html" title=" " alt="" coords="199,5,349,45"/>
+<area shape="poly" id="edge2191_Node000000_Node000001" title=" " alt="" coords="46,415,56,333,72,226,97,123,113,83,131,55,162,35,198,25,199,30,165,40,135,59,118,85,102,125,77,227,61,334,52,415"/>
+<area shape="rect" id="Node000002" href="$classcolorama_1_1tests_1_1ansitowin32__test_1_1AnsiToWin32Test.html" title=" " alt="" coords="173,69,375,109"/>
+<area shape="poly" id="edge2192_Node000000_Node000002" title=" " alt="" coords="48,415,59,345,77,257,101,174,116,142,131,119,150,105,172,96,174,101,153,110,135,123,120,144,106,176,82,258,64,346,53,415"/>
+<area shape="rect" id="Node000003" href="$classcolorama_1_1tests_1_1ansitowin32__test_1_1StreamWrapperTest.html" title=" " alt="" coords="173,133,375,173"/>
+<area shape="poly" id="edge2193_Node000000_Node000003" title=" " alt="" coords="45,415,50,365,64,303,89,239,108,209,132,183,150,170,171,161,174,166,153,175,135,187,112,212,94,241,69,304,55,366,50,415"/>
+<area shape="rect" id="Node000004" href="$classcolorama_1_1tests_1_1initialise__test_1_1InitTest.html" title=" " alt="" coords="185,197,363,237"/>
+<area shape="poly" id="edge2194_Node000000_Node000004" title=" " alt="" coords="48,414,57,376,73,331,97,286,132,247,156,232,184,222,185,227,159,237,135,251,102,289,78,333,63,378,54,415"/>
+<area shape="rect" id="Node000005" href="$classcolorama_1_1tests_1_1initialise__test_1_1JustFixWindowsConsoleTest.html" title=" " alt="" coords="155,261,393,301"/>
+<area shape="poly" id="edge2195_Node000000_Node000005" title=" " alt="" coords="55,415,84,362,106,334,132,311,154,299,156,304,135,316,109,338,88,365,59,417"/>
+<area shape="rect" id="Node000006" href="$classcolorama_1_1tests_1_1isatty__test_1_1IsattyTest.html" title=" " alt="" coords="194,325,354,365"/>
+<area shape="poly" id="edge2196_Node000000_Node000006" title=" " alt="" coords="69,417,98,395,132,375,193,355,195,360,134,380,101,399,72,422"/>
+<area shape="rect" id="Node000007" href="$classcolorama_1_1tests_1_1winterm__test_1_1WinTermTest.html" title=" " alt="" coords="185,389,363,429"/>
+<area shape="poly" id="edge2197_Node000000_Node000007" title=" " alt="" coords="99,431,185,419,186,424,99,437"/>
+<area shape="rect" id="Node000008" href="$classpip_1_1__vendor_1_1colorama_1_1tests_1_1ansi__test_1_1AnsiTest.html" title=" " alt="" coords="159,453,389,493"/>
+<area shape="poly" id="edge2198_Node000000_Node000008" title=" " alt="" coords="99,446,159,455,159,460,98,451"/>
+<area shape="rect" id="Node000009" href="$classpip_1_1__vendor_1_1colorama_1_1tests_1_1ansitowin32__test_1_1AnsiToWin32Test.html" title=" " alt="" coords="133,517,415,557"/>
+<area shape="poly" id="edge2199_Node000000_Node000009" title=" " alt="" coords="72,461,101,483,134,503,166,515,164,520,132,508,98,488,69,465"/>
+<area shape="rect" id="Node000010" href="$classpip_1_1__vendor_1_1colorama_1_1tests_1_1ansitowin32__test_1_1StreamWrapperTest.html" title=" " alt="" coords="133,581,415,621"/>
+<area shape="poly" id="edge2200_Node000000_Node000010" title=" " alt="" coords="59,465,88,518,109,545,135,567,156,579,154,584,132,572,106,548,84,521,55,468"/>
+<area shape="rect" id="Node000011" href="$classpip_1_1__vendor_1_1colorama_1_1tests_1_1initialise__test_1_1InitTest.html" title=" " alt="" coords="145,645,403,685"/>
+<area shape="poly" id="edge2201_Node000000_Node000011" title=" " alt="" coords="54,467,63,505,78,549,102,594,135,631,153,643,150,647,132,635,97,597,73,551,57,506,48,469"/>
+<area shape="rect" id="Node000012" href="$classpip_1_1__vendor_1_1colorama_1_1tests_1_1initialise__test_1_1JustFixWindowsConsoleTest.html" title=" " alt="" coords="145,709,403,749"/>
+<area shape="poly" id="edge2202_Node000000_Node000012" title=" " alt="" coords="50,467,55,517,69,578,94,642,112,670,135,695,151,707,148,711,132,699,108,674,89,644,64,580,50,517,45,468"/>
+<area shape="rect" id="Node000013" href="$classpip_1_1__vendor_1_1colorama_1_1tests_1_1isatty__test_1_1IsattyTest.html" title=" " alt="" coords="155,773,393,813"/>
+<area shape="poly" id="edge2203_Node000000_Node000013" title=" " alt="" coords="53,467,64,536,82,624,106,707,120,738,135,759,156,774,153,779,131,763,116,741,101,709,77,625,59,537,48,468"/>
+<area shape="rect" id="Node000014" href="$classpip_1_1__vendor_1_1colorama_1_1tests_1_1winterm__test_1_1WinTermTest.html" title=" " alt="" coords="146,837,402,877"/>
+<area shape="poly" id="edge2204_Node000000_Node000014" title=" " alt="" coords="52,467,61,549,77,656,102,758,118,797,135,824,150,835,147,839,131,827,113,800,97,760,72,657,56,550,46,468"/>
+</map>

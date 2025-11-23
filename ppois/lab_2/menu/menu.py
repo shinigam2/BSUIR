@@ -1,12 +1,12 @@
-"""
-Полное меню ресторана.
-"""
-
 from typing import List, Optional
 from menu.category import Category
 from exceptions import EntityNotFoundError
 
 
+## @brief Полное меню ресторана — коллекция категорий блюд.
+#  @details Содержит список категорий (например, «Салаты», «Горячие блюда») и предоставляет
+#  методы для поиска блюд по названию, добавления новых категорий и получения всех доступных блюд.
+#  Является центральным элементом управления ассортиментом ресторана.
 class Menu:
     def __init__(self, name: str = "Основное меню"):
         self.name = name

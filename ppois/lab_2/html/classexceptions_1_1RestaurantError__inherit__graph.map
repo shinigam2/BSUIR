@@ -1,0 +1,37 @@
+<map id="exceptions.RestaurantError" name="exceptions.RestaurantError">
+<area shape="rect" id="Node000001" title="Базовое исключение для всей системы управления рестораном." alt="" coords="140,493,339,518"/>
+<area shape="rect" id="Node000003" href="$classexceptions_1_1EntityNotFoundError.html" title="Исключение: запрашиваемый объект не найден." alt="" coords="401,5,599,45"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="238,479,245,397,253,343,266,283,284,222,310,161,343,105,385,55,401,44,404,48,388,59,347,108,315,164,290,224,271,285,258,343,250,397,244,479"/>
+<area shape="rect" id="Node000004" href="$classexceptions_1_1InvalidOperationError.html" title="Исключение: попытка выполнить недопустимую операцию." alt="" coords="397,69,603,109"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="240,479,250,407,274,311,293,259,317,208,348,161,385,119,401,107,405,112,388,123,352,164,322,211,298,261,279,312,256,408,245,479"/>
+<area shape="rect" id="Node000005" href="$classexceptions_1_1PermissionDeniedError.html" title="Исключение: отсутствие прав на выполнение действия." alt="" coords="393,133,607,173"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="242,478,256,418,283,338,302,296,325,255,352,217,385,183,403,171,406,176,388,187,356,220,329,258,306,298,288,340,261,419,248,479"/>
+<area shape="rect" id="Node000006" href="$classexceptions_1_1SystemNotReadyError.html" title="Исключение: система не готова к выполнению операции." alt="" coords="395,197,605,237"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="246,478,263,429,292,366,332,302,357,273,385,247,405,235,407,240,388,251,361,277,336,305,297,369,268,431,251,480"/>
+<area shape="rect" id="Node000007" href="$classfinance_1_1exceptions_1_1CardExpiredError.html" title="Исключение: срок действия карты истёк." alt="" coords="387,261,613,301"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="251,479,272,441,302,396,340,350,385,311,407,299,410,304,388,316,344,354,306,399,276,444,255,481"/>
+<area shape="rect" id="Node000008" href="$classfinance_1_1exceptions_1_1InsufficientFundsError.html" title="Исключение: недостаточно средств на банковском счёте." alt="" coords="390,325,610,365"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="259,480,313,427,348,399,385,375,412,363,414,368,388,380,351,404,316,431,263,484"/>
+<area shape="rect" id="Node000009" href="$classfinance_1_1exceptions_1_1InvalidCVVError.html" title="Исключение: неверный CVV&#45;код карты." alt="" coords="404,389,596,429"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="278,484,386,439,422,427,424,432,388,444,280,489"/>
+<area shape="rect" id="Node000010" href="$classfinance_1_1exceptions_1_1InvalidCardNumberError.html" title="Исключения, специфичные для финансового модуля." alt="" coords="404,453,596,493"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="352,489,403,482,404,488,353,494"/>
+<area shape="rect" id="Node000011" href="$classfinance_1_1exceptions_1_1InvalidPasswordError.html" title="Исключение: неверный пароль для онлайн&#45;платежа." alt="" coords="404,517,596,557"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="353,517,404,523,403,528,352,522"/>
+<area shape="rect" id="Node000012" href="$classorders_1_1exceptions_1_1DishNotAvailableError.html" title="Исключение: попытка добавить в заказ недоступное блюдо." alt="" coords="403,581,597,621"/>
+<area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="280,521,388,567,424,579,422,584,386,572,278,526"/>
+<area shape="rect" id="Node000013" href="$classorders_1_1exceptions_1_1InvalidOrderStatusError.html" title="Исключение: операция над заказом в неподходящем статусе." alt="" coords="407,645,593,685"/>
+<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="263,527,316,579,351,607,388,631,414,643,412,648,385,636,348,611,313,583,259,530"/>
+<area shape="rect" id="Node000014" href="$classorders_1_1exceptions_1_1OrderNotPaidError.html" title="Исключения, специфичные для модуля заказов." alt="" coords="399,709,601,749"/>
+<area shape="poly" id="edge13_Node000001_Node000014" title=" " alt="" coords="255,529,276,567,306,611,344,657,388,695,410,707,407,712,385,700,340,660,302,615,272,569,251,532"/>
+<area shape="rect" id="Node000015" href="$classstaff_1_1exceptions_1_1InvalidQualificationError.html" title="Исключение: указан недопустимый уровень квалификации." alt="" coords="413,773,587,813"/>
+<area shape="poly" id="edge14_Node000001_Node000015" title=" " alt="" coords="251,531,268,580,297,642,336,705,361,734,388,759,413,774,411,778,385,763,357,738,332,708,292,644,263,582,246,533"/>
+<area shape="rect" id="Node000016" href="$classstaff_1_1exceptions_1_1ShiftAlreadyStartedError.html" title="Исключение: попытка начать смену, когда она уже начата." alt="" coords="395,837,605,877"/>
+<area shape="poly" id="edge15_Node000001_Node000016" title=" " alt="" coords="248,531,261,592,288,671,306,712,329,753,356,790,388,823,406,835,403,839,385,827,352,794,325,756,302,715,283,672,256,593,242,532"/>
+<area shape="rect" id="Node000017" href="$classstaff_1_1exceptions_1_1WorkerNotAssignedError.html" title="Исключения, специфичные для модуля персонала." alt="" coords="401,901,599,941"/>
+<area shape="poly" id="edge16_Node000001_Node000017" title=" " alt="" coords="245,531,256,602,279,698,298,750,322,800,352,847,388,887,405,899,401,903,385,891,348,850,317,803,293,752,274,700,250,603,240,532"/>
+<area shape="rect" id="Node000018" href="$classstaff_1_1exceptions_1_1WorkerNotOnShiftError.html" title="Исключение: попытка завершить смену, когда работник не на смене." alt="" coords="401,965,599,1005"/>
+<area shape="poly" id="edge17_Node000001_Node000018" title=" " alt="" coords="244,532,250,613,258,667,271,726,290,787,315,847,347,903,388,951,404,963,401,967,385,955,343,906,310,849,284,789,266,727,253,668,245,614,238,532"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,493,92,518"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="106,503,140,503,140,508,106,508"/>
+</map>

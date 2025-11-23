@@ -1,0 +1,39 @@
+<map id="pygments.formatter.Formatter" name="pygments.formatter.Formatter">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,429,225,454"/>
+<area shape="rect" id="Node000002" href="$classpygments_1_1formatters_1_1bbcode_1_1BBCodeFormatter.html" title=" " alt="" coords="295,5,509,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="117,415,129,343,155,246,175,194,201,143,233,96,272,55,293,41,296,46,275,59,237,100,205,146,180,196,160,248,134,344,122,416"/>
+<area shape="rect" id="Node000003" href="$classpygments_1_1formatters_1_1groff_1_1GroffFormatter.html" title=" " alt="" coords="303,69,501,109"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="119,415,135,354,163,274,184,232,208,190,237,152,272,119,301,102,304,107,275,123,241,156,213,193,188,234,168,276,140,356,124,416"/>
+<area shape="rect" id="Node000004" href="$classpygments_1_1formatters_1_1html_1_1HtmlFormatter.html" title=" " alt="" coords="303,133,501,173"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="123,414,142,365,173,302,216,238,242,209,272,183,301,167,304,172,275,188,246,212,220,241,177,305,147,367,127,416"/>
+<area shape="rect" id="Node000005" href="$classpygments_1_1formatters_1_1img_1_1ImageFormatter.html" title=" " alt="" coords="305,197,499,237"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="128,415,150,377,183,332,224,286,272,247,304,232,306,237,275,252,227,290,187,335,155,380,132,418"/>
+<area shape="rect" id="Node000009" href="$classpygments_1_1formatters_1_1irc_1_1IRCFormatter.html" title=" " alt="" coords="310,261,494,301"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="136,417,194,363,232,335,272,311,309,296,311,301,275,316,235,340,197,368,140,421"/>
+<area shape="rect" id="Node000010" href="$classpygments_1_1formatters_1_1latex_1_1LatexFormatter.html" title=" " alt="" coords="301,325,503,365"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="156,421,272,375,313,363,315,368,274,380,158,425"/>
+<area shape="rect" id="Node000011" href="$classpygments_1_1formatters_1_1other_1_1NullFormatter.html" title=" " alt="" coords="301,389,503,429"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="239,425,301,418,302,423,239,430"/>
+<area shape="rect" id="Node000012" href="$classpygments_1_1formatters_1_1other_1_1RawTokenFormatter.html" title=" " alt="" coords="301,453,503,493"/>
+<area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="239,452,302,459,301,465,239,458"/>
+<area shape="rect" id="Node000013" href="$classpygments_1_1formatters_1_1other_1_1TestcaseFormatter.html" title=" " alt="" coords="301,517,503,557"/>
+<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="158,457,274,503,315,515,313,520,272,508,156,462"/>
+<area shape="rect" id="Node000014" href="$classpygments_1_1formatters_1_1pangomarkup_1_1PangoMarkupFormatter.html" title=" " alt="" coords="273,581,531,621"/>
+<area shape="poly" id="edge13_Node000001_Node000014" title=" " alt="" coords="140,462,197,515,235,543,275,567,303,579,301,584,272,572,232,548,194,519,136,466"/>
+<area shape="rect" id="Node000015" href="$classpygments_1_1formatters_1_1rtf_1_1RtfFormatter.html" title=" " alt="" coords="311,645,493,685"/>
+<area shape="poly" id="edge14_Node000001_Node000015" title=" " alt="" coords="132,465,155,502,187,548,227,593,275,631,311,648,309,653,272,636,224,597,183,551,150,505,128,468"/>
+<area shape="rect" id="Node000016" href="$classpygments_1_1formatters_1_1svg_1_1SvgFormatter.html" title=" " alt="" coords="307,709,497,749"/>
+<area shape="poly" id="edge15_Node000001_Node000016" title=" " alt="" coords="127,466,147,516,177,578,220,642,246,670,275,695,308,712,305,717,272,700,242,674,216,645,173,581,142,518,123,468"/>
+<area shape="rect" id="Node000017" href="$classpygments_1_1formatters_1_1terminal256_1_1Terminal256Formatter.html" title=" " alt="" coords="279,773,525,813"/>
+<area shape="poly" id="edge16_Node000001_Node000017" title=" " alt="" coords="124,467,140,527,168,607,188,649,213,689,241,727,275,759,293,771,290,775,272,763,237,730,208,692,184,651,163,609,135,529,119,468"/>
+<area shape="rect" id="Node000019" href="$classpygments_1_1formatters_1_1terminal_1_1TerminalFormatter.html" title=" " alt="" coords="291,837,513,877"/>
+<area shape="poly" id="edge18_Node000001_Node000019" title=" " alt="" coords="122,467,134,539,160,635,180,687,205,737,237,783,275,823,292,835,289,839,272,827,233,786,201,739,175,689,155,637,129,540,117,468"/>
+<area shape="rect" id="Node000006" href="$classpygments_1_1formatters_1_1img_1_1BmpImageFormatter.html" title=" " alt="" coords="605,133,799,173"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="509,192,607,171,608,176,510,197"/>
+<area shape="rect" id="Node000007" href="$classpygments_1_1formatters_1_1img_1_1GifImageFormatter.html" title=" " alt="" coords="605,197,799,237"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="513,215,605,215,605,220,513,220"/>
+<area shape="rect" id="Node000008" href="$classpygments_1_1formatters_1_1img_1_1JpgImageFormatter.html" title=" " alt="" coords="605,261,799,301"/>
+<area shape="poly" id="edge7_Node000005_Node000008" title=" " alt="" coords="510,238,608,259,607,264,509,243"/>
+<area shape="rect" id="Node000018" href="$classpygments_1_1formatters_1_1terminal256_1_1TerminalTrueColorFormatter.html" title=" " alt="" coords="579,773,825,813"/>
+<area shape="poly" id="edge17_Node000017_Node000018" title=" " alt="" coords="539,791,578,791,578,796,539,796"/>
+</map>

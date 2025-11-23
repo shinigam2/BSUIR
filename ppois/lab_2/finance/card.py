@@ -1,13 +1,12 @@
-"""
-Платёжная карта, привязанная к банковскому счёту.
-"""
-
 import datetime
 from finance.bank_account import BankAccount
 from finance.exceptions import InvalidCardNumberError, InvalidCVVError, CardExpiredError, InvalidPasswordError
 from finance.password_validator import PasswordValidator
 
-
+## @brief Платёжная карта, привязанная к банковскому счёту.
+#  @details Хранит номер карты, CVV, срок действия и опциональный пароль для онлайн-платежей.
+#  Выполняет валидацию данных при создании и предоставляет методы для верификации.
+#  Интегрируется с банковским счётом для проведения финансовых операций.
 class Card:
     def __init__(
         self,

@@ -1,11 +1,10 @@
-"""
-Элемент заказа: одно блюдо + количество.
-"""
-
 from menu.dish import Dish
 from orders.exceptions import DishNotAvailableError
 
-
+## @brief Элемент заказа — одно блюдо с указанием количества.
+#  @details Представляет позицию в заказе: связывает блюдо и его количество.
+#  Проверяет доступность блюда при создании и рассчитывает общую стоимость позиции.
+#  Используется в составе заказа (Order) для формирования итогового счёта.
 class OrderItem:
     def __init__(self, dish: Dish, quantity: int = 1):
         if not dish.is_available:

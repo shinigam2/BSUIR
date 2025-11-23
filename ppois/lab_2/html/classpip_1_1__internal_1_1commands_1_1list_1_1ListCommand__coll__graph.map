@@ -1,0 +1,15 @@
+<map id="pip._internal.commands.list.ListCommand" name="pip._internal.commands.list.ListCommand">
+<area shape="rect" id="Node000001" title=" " alt="" coords="965,104,1172,144"/>
+<area shape="rect" id="Node000002" href="$classpip_1_1__internal_1_1cli_1_1req__command_1_1IndexGroupCommand.html" title=" " alt="" coords="676,69,916,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="930,104,965,108,965,113,929,109"/>
+<area shape="rect" id="Node000003" href="$classpip_1_1__internal_1_1cli_1_1base__command_1_1Command.html" title=" " alt="" coords="376,69,541,109"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="555,87,675,87,675,92,555,92"/>
+<area shape="rect" id="Node000004" href="$classpip_1_1__internal_1_1cli_1_1command__context_1_1CommandContextMixIn.html" title=" " alt="" coords="5,27,241,67"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="255,61,376,76,375,82,255,66"/>
+<area shape="rect" id="Node000006" href="$classpip_1_1__internal_1_1cli_1_1req__command_1_1SessionCommandMixin.html" title=" " alt="" coords="333,5,584,45"/>
+<area shape="poly" id="edge6_Node000006_Node000004" title=" " alt="" coords="255,36,333,31,333,36,255,41"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="104,102,143,127"/>
+<area shape="poly" id="edge7_Node000001_Node000005" title=" " alt="" coords="157,113,333,119,681,122,965,122,965,127,681,127,333,124,157,119"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="156,110,376,93,376,98,157,115"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="579,45,691,67,690,72,578,51"/>
+</map>

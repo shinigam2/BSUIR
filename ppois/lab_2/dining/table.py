@@ -1,11 +1,11 @@
-"""
-Столик в ресторане.
-"""
-
 from dining.customer import Customer
 from exceptions import InvalidOperationError
 
 
+## @brief Столик в ресторане.
+#  @details Представляет физический стол с уникальным ID, вместимостью и зоной размещения.
+#  Поддерживает статус занятости и привязку к клиенту.
+#  Может быть занят или освобождён с соответствующей валидацией.
 class Table:
     def __init__(self, table_id: int, capacity: int, hall_name: str = "Основной зал"):
         if capacity <= 0:

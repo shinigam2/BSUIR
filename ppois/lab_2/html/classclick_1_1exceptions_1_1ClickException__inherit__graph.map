@@ -1,0 +1,21 @@
+<map id="click.exceptions.ClickException" name="click.exceptions.ClickException">
+<area shape="rect" id="Node000001" title=" " alt="" coords="140,110,367,135"/>
+<area shape="rect" id="Node000003" href="$classclick_1_1exceptions_1_1FileError.html" title=" " alt="" coords="423,85,609,110"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="380,108,423,104,423,109,380,113"/>
+<area shape="rect" id="Node000004" href="$classclick_1_1exceptions_1_1UsageError.html" title=" " alt="" coords="415,134,617,159"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="380,132,415,135,414,140,380,137"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,110,92,135"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="106,120,140,120,140,125,106,125"/>
+<area shape="rect" id="Node000005" href="$classclick_1_1exceptions_1_1BadArgumentUsage.html" title=" " alt="" coords="667,5,887,45"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="606,126,616,121,631,105,639,89,647,72,664,55,685,43,688,48,667,59,652,75,644,91,636,109,619,125,609,131"/>
+<area shape="rect" id="Node000006" href="$classclick_1_1exceptions_1_1BadOptionUsage.html" title=" " alt="" coords="677,69,876,109"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="587,128,685,107,686,112,589,134"/>
+<area shape="rect" id="Node000007" href="$classclick_1_1exceptions_1_1BadParameter.html" title=" " alt="" coords="665,134,888,159"/>
+<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="631,144,665,144,665,149,631,149"/>
+<area shape="rect" id="Node000009" href="$classclick_1_1exceptions_1_1NoArgsIsHelpError.html" title=" " alt="" coords="682,184,871,224"/>
+<area shape="poly" id="edge8_Node000004_Node000009" title=" " alt="" coords="589,160,686,181,685,187,587,165"/>
+<area shape="rect" id="Node000010" href="$classclick_1_1exceptions_1_1NoSuchOption.html" title=" " alt="" coords="665,249,888,274"/>
+<area shape="poly" id="edge9_Node000004_Node000010" title=" " alt="" coords="547,165,601,200,666,234,706,246,704,251,664,238,598,205,544,170"/>
+<area shape="rect" id="Node000008" href="$classclick_1_1exceptions_1_1MissingParameter.html" title=" " alt="" coords="936,127,1117,167"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="902,144,936,144,936,149,902,149"/>
+</map>

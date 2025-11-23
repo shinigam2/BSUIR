@@ -1,0 +1,30 @@
+<map id="coverage.control.Coverage._post_init" name="coverage.control.Coverage._post_init">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,125,207,165"/>
+<area shape="rect" id="Node000002" href="$classcoverage_1_1control_1_1Coverage.html#ad59981311f247a72851f4f9b6d68f2cc" title=" " alt="" coords="255,236,456,276"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="153,163,298,228,296,233,151,168"/>
+<area shape="rect" id="Node000003" href="$class__pytest_1_1fixtures_1_1FixtureRequest.html#a9ed7b83923283e6cc50ae1c56f68b36d" title=" " alt="" coords="852,5,1024,45"/>
+<area shape="poly" id="edge16_Node000001_Node000003" title=" " alt="" coords="155,123,309,68,405,41,504,21,575,14,631,15,759,21,838,22,838,27,759,27,631,20,575,20,504,27,406,46,310,73,157,128"/>
+<area shape="rect" id="Node000004" href="$classpip_1_1__vendor_1_1rich_1_1theme_1_1Theme.html#a66944133178df92a2cc2793b6053a2ea" title=" " alt="" coords="807,185,1069,210"/>
+<area shape="poly" id="edge17_Node000001_Node000004" title=" " alt="" coords="207,149,793,186,793,191,207,154"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="364,234,384,197,414,151,454,105,477,85,503,68,543,49,586,35,675,17,761,11,838,12,838,17,761,16,676,22,588,40,545,54,505,73,480,89,458,109,418,154,388,200,368,237"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="366,275,384,317,413,369,453,421,478,443,505,460,573,489,603,497,632,499,660,497,690,490,757,460,791,438,822,409,848,377,871,343,905,276,926,222,931,224,910,278,875,346,852,381,825,413,795,442,760,465,692,495,661,502,632,505,602,502,571,495,503,465,475,447,450,425,409,372,379,319,361,277"/>
+<area shape="rect" id="Node000005" href="$classcoverage_1_1sqldata_1_1CoverageData.html#a125bc386aa1ebc3e2a0c58cfa381c07f" title=" " alt="" coords="531,208,731,248"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="456,243,518,237,518,242,456,248"/>
+<area shape="rect" id="Node000006" href="$classcoverage_1_1control_1_1Coverage.html#a7aadd4125ff8ed2858dbefd4193b1891" title=" " alt="" coords="504,107,759,133"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="396,234,591,136,593,141,398,238"/>
+<area shape="rect" id="Node000009" href="$classcoverage_1_1inorout_1_1InOrOut.html#a33050111b410168f6a75af604f28e5a1" title=" " alt="" coords="509,273,753,298"/>
+<area shape="poly" id="edge12_Node000002_Node000009" title=" " alt="" coords="456,264,498,269,498,274,456,269"/>
+<area shape="rect" id="Node000010" href="$classcoverage_1_1plugin_1_1CoveragePlugin.html#ae270dad8f3ed964c2e2284540eb6ffd7" title=" " alt="" coords="535,323,727,363"/>
+<area shape="poly" id="edge13_Node000002_Node000010" title=" " alt="" coords="408,274,505,308,533,317,532,322,503,313,406,279"/>
+<area shape="rect" id="Node000011" href="$classcoverage_1_1plugin__support_1_1DebugPluginWrapper.html#aaec94a48e3abe9d3673170c528f69e6d" title=" " alt="" coords="523,411,739,451"/>
+<area shape="poly" id="edge14_Node000002_Node000011" title=" " alt="" coords="380,274,435,322,505,372,565,403,562,407,503,377,432,326,377,278"/>
+<area shape="poly" id="edge8_Node000006_Node000001" title=" " alt="" coords="504,129,221,143,220,137,503,123"/>
+<area shape="poly" id="edge9_Node000006_Node000003" title=" " alt="" coords="664,105,806,55,838,46,839,51,807,60,666,110"/>
+<area shape="poly" id="edge10_Node000006_Node000004" title=" " alt="" coords="691,130,760,149,808,169,845,179,844,184,806,175,758,155,690,135"/>
+<area shape="poly" id="edge11_Node000006_Node000006" title=" " alt="" coords="587,109,577,99,582,89,601,83,631,81,671,85,681,90,685,96,681,98,678,94,669,90,631,86,602,88,586,93,583,98,591,105"/>
+<area shape="rect" id="Node000007" href="$classcoverage_1_1control_1_1Coverage.html#a0a209929ba925c63ced70c5a8436551e" title=" " alt="" coords="823,70,1053,95"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="736,105,819,94,820,100,736,110"/>
+<area shape="rect" id="Node000008" href="$classpip_1_1__vendor_1_1urllib3_1_1util_1_1queue_1_1LifoQueue.html#a79f5c41dd9590e2270f41def252a4326" title=" " alt="" coords="831,120,1045,160"/>
+<area shape="poly" id="edge7_Node000006_Node000008" title=" " alt="" coords="759,126,817,129,817,135,759,131"/>
+<area shape="poly" id="edge15_Node000011_Node000011" title=" " alt="" coords="581,411,577,401,586,392,604,386,631,384,663,387,680,394,678,399,662,392,631,389,605,391,588,396,583,402,586,409"/>
+</map>

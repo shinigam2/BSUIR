@@ -1,0 +1,53 @@
+<map id="jinja2.nodes.Stmt" name="jinja2.nodes.Stmt">
+<area shape="rect" id="Node000001" title=" " alt="" coords="508,491,644,516"/>
+<area shape="rect" id="Node000006" href="$classjinja2_1_1nodes_1_1Assign.html" title=" " alt="" coords="715,5,863,31"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="578,476,591,380,614,250,630,184,647,124,667,75,690,41,714,26,717,30,694,45,672,78,652,126,635,185,620,251,596,381,583,477"/>
+<area shape="rect" id="Node000007" href="$classjinja2_1_1nodes_1_1AssignBlock.html" title=" " alt="" coords="697,55,881,80"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="574,477,576,401,590,298,604,242,625,187,653,136,690,91,708,78,711,82,694,95,658,139,630,189,609,244,595,299,581,402,579,477"/>
+<area shape="rect" id="Node000008" href="$classjinja2_1_1nodes_1_1Block.html" title=" " alt="" coords="719,104,860,129"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="575,477,580,410,596,319,611,271,631,223,657,179,690,140,717,124,720,128,694,144,661,182,636,225,616,272,601,320,585,410,580,477"/>
+<area shape="rect" id="Node000009" href="$classjinja2_1_1nodes_1_1Break.html" title=" " alt="" coords="718,153,861,179"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="576,476,584,417,603,340,618,299,637,259,661,222,690,189,716,174,719,178,694,193,665,225,641,262,623,301,608,341,590,418,582,477"/>
+<area shape="rect" id="Node000010" href="$classjinja2_1_1nodes_1_1CallBlock.html" title=" " alt="" coords="706,203,873,228"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="578,477,589,426,610,362,642,296,664,265,690,239,711,226,714,230,694,243,668,269,647,298,615,364,594,428,584,478"/>
+<area shape="rect" id="Node000011" href="$classjinja2_1_1nodes_1_1Continue.html" title=" " alt="" coords="708,252,871,277"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="581,476,595,435,617,384,648,332,668,308,690,288,712,275,715,280,694,292,672,312,653,335,622,386,600,437,587,478"/>
+<area shape="rect" id="Node000012" href="$classjinja2_1_1nodes_1_1EvalContextModifier.html" title=" " alt="" coords="697,302,881,342"/>
+<area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="588,477,629,416,657,382,690,353,714,340,717,344,694,358,661,386,633,419,593,480"/>
+<area shape="rect" id="Node000014" href="$classjinja2_1_1nodes_1_1ExprStmt.html" title=" " alt="" coords="707,367,872,392"/>
+<area shape="poly" id="edge13_Node000001_Node000014" title=" " alt="" coords="596,478,637,439,691,402,722,390,724,395,693,407,641,443,600,482"/>
+<area shape="rect" id="Node000015" href="$classjinja2_1_1nodes_1_1Extends.html" title=" " alt="" coords="711,416,868,441"/>
+<area shape="poly" id="edge14_Node000001_Node000015" title=" " alt="" coords="615,483,691,451,733,439,735,444,693,457,617,487"/>
+<area shape="rect" id="Node000016" href="$classjinja2_1_1nodes_1_1FilterBlock.html" title=" " alt="" coords="702,465,877,491"/>
+<area shape="poly" id="edge15_Node000001_Node000016" title=" " alt="" coords="658,491,701,486,702,491,658,496"/>
+<area shape="rect" id="Node000017" href="$classjinja2_1_1nodes_1_1For.html" title=" " alt="" coords="727,515,852,540"/>
+<area shape="poly" id="edge16_Node000001_Node000017" title=" " alt="" coords="659,510,727,518,726,523,658,515"/>
+<area shape="rect" id="Node000018" href="$classjinja2_1_1nodes_1_1FromImport.html" title=" " alt="" coords="699,564,880,589"/>
+<area shape="poly" id="edge17_Node000001_Node000018" title=" " alt="" coords="617,519,693,550,731,561,730,567,691,555,615,524"/>
+<area shape="rect" id="Node000019" href="$classjinja2_1_1nodes_1_1If.html" title=" " alt="" coords="732,613,847,639"/>
+<area shape="poly" id="edge18_Node000001_Node000019" title=" " alt="" coords="599,524,640,563,693,600,732,614,731,619,691,604,637,567,596,528"/>
+<area shape="rect" id="Node000020" href="$classjinja2_1_1nodes_1_1Import.html" title=" " alt="" coords="715,663,863,688"/>
+<area shape="poly" id="edge19_Node000001_Node000020" title=" " alt="" coords="592,527,632,589,660,622,693,649,716,660,714,665,691,654,657,626,628,592,588,530"/>
+<area shape="rect" id="Node000021" href="$classjinja2_1_1nodes_1_1Include.html" title=" " alt="" coords="713,712,865,737"/>
+<area shape="poly" id="edge20_Node000001_Node000021" title=" " alt="" coords="588,529,602,567,624,613,654,660,694,699,714,710,712,715,690,703,650,663,619,616,597,569,583,530"/>
+<area shape="rect" id="Node000022" href="$classjinja2_1_1nodes_1_1Macro.html" title=" " alt="" coords="717,761,862,787"/>
+<area shape="poly" id="edge21_Node000001_Node000022" title=" " alt="" coords="584,529,596,576,617,636,649,697,669,724,694,748,718,761,715,766,690,752,665,728,644,700,612,638,591,578,579,530"/>
+<area shape="rect" id="Node000023" href="$classjinja2_1_1nodes_1_1Output.html" title=" " alt="" coords="715,811,864,836"/>
+<area shape="poly" id="edge22_Node000001_Node000023" title=" " alt="" coords="582,529,591,586,610,658,624,696,643,733,666,768,694,797,716,811,713,815,690,801,662,771,638,736,620,699,605,660,586,587,577,530"/>
+<area shape="rect" id="Node000024" href="$classjinja2_1_1nodes_1_1OverlayScope.html" title=" " alt="" coords="692,860,887,885"/>
+<area shape="poly" id="edge23_Node000001_Node000024" title=" " alt="" coords="581,530,586,594,603,680,618,725,637,770,662,811,694,847,710,858,707,862,690,851,658,814,632,772,613,727,598,681,581,595,575,530"/>
+<area shape="rect" id="Node000025" href="$classjinja2_1_1nodes_1_1Scope.html" title=" " alt="" coords="717,909,861,935"/>
+<area shape="poly" id="edge24_Node000001_Node000025" title=" " alt="" coords="579,530,582,602,597,701,611,754,631,806,659,854,694,896,718,911,716,916,690,900,654,857,627,808,606,756,592,702,577,603,574,530"/>
+<area shape="rect" id="Node000026" href="$classjinja2_1_1nodes_1_1With.html" title=" " alt="" coords="722,959,857,984"/>
+<area shape="poly" id="edge25_Node000001_Node000026" title=" " alt="" coords="583,529,597,622,620,748,636,811,653,868,673,914,694,945,707,955,723,962,721,967,704,960,690,949,668,917,648,870,630,812,615,749,592,623,578,530"/>
+<area shape="rect" id="Node000002" href="$classjinja2_1_1nodes_1_1Node.html" title=" " alt="" coords="321,491,460,516"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="473,501,508,501,508,506,473,506"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="144,465,233,491"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="248,483,321,492,321,497,247,488"/>
+<area shape="rect" id="Node000004" href="$classjinja2_1_1nodes_1_1NodeType.html" title=" " alt="" coords="104,515,273,540"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="286,513,320,509,321,514,287,518"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="5,515,56,540"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="70,525,104,525,104,530,70,530"/>
+<area shape="rect" id="Node000013" href="$classjinja2_1_1nodes_1_1ScopedEvalContextModifier.html" title=" " alt="" coords="935,302,1165,342"/>
+<area shape="poly" id="edge12_Node000012_Node000013" title=" " alt="" coords="895,319,935,319,935,325,895,325"/>
+</map>

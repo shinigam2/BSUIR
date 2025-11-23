@@ -1,0 +1,15 @@
+<map id="staff.base.Worker.end_shift" name="staff.base.Worker.end_shift">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,165,168,205"/>
+<area shape="rect" id="Node000002" href="$classstaff_1_1base_1_1Worker.html#abc0583580ce57ddb7f76f95d3932a413" title=" " alt="" coords="251,5,390,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="101,163,148,110,180,80,215,55,237,44,240,48,217,60,183,84,152,113,105,167"/>
+<area shape="rect" id="Node000003" href="$classdelivery_1_1courier_1_1Courier.html#a3182fbe81372cc23d18c36bef542f447" title=" " alt="" coords="233,69,408,109"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="123,163,215,119,235,111,237,116,217,124,125,168"/>
+<area shape="rect" id="Node000004" href="$classstaff_1_1base_1_1Worker.html#a87e3b165f34d49c4a9f8f5595de2d276" title=" " alt="" coords="251,133,390,173"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="168,172,237,162,238,167,169,177"/>
+<area shape="rect" id="Node000005" href="$classstaff_1_1roles_1_1Waiter.html#aa2279d18d4e072b6e982b25e37f421a5" title=" " alt="" coords="253,197,389,237"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="169,194,240,204,239,209,168,199"/>
+<area shape="rect" id="Node000006" href="$classstaff_1_1roles_1_1Cook.html#a50fca2f6f167c55dd1f5f2222c2b44a3" title=" " alt="" coords="216,262,425,287"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="124,203,168,226,217,247,245,256,244,261,215,252,166,231,122,208"/>
+<area shape="rect" id="Node000007" href="$classstaff_1_1roles_1_1Manager.html#acb5d6154a1388405ebd3e350e60708af" title=" " alt="" coords="245,312,396,352"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="108,204,155,250,185,275,217,296,234,305,231,309,215,301,182,279,151,254,104,208"/>
+</map>

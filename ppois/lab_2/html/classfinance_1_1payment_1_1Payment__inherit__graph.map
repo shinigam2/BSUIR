@@ -1,0 +1,9 @@
+<map id="finance.payment.Payment" name="finance.payment.Payment">
+<area shape="rect" id="Node000001" title="Абстрактный базовый класс для всех видов платежей." alt="" coords="143,79,335,104"/>
+<area shape="rect" id="Node000003" href="$classfinance_1_1payment_1_1CardPayment.html" title="Платёж с использованием банковской карты." alt="" coords="5,152,228,177"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="209,113,138,154,135,149,207,108"/>
+<area shape="rect" id="Node000004" href="$classfinance_1_1payment_1_1CashPayment.html" title="Наличный платёж за заказ." alt="" coords="251,152,475,177"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="272,108,344,149,342,154,270,113"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="215,5,264,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="242,44,242,79,237,79,237,44"/>
+</map>

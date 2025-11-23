@@ -1,0 +1,44 @@
+<map id="coverage.parser.AstArcAnalyzer.add_arc" name="coverage.parser.AstArcAnalyzer.add_arc">
+<area shape="rect" id="Node000001" title=" " alt="" coords="655,397,937,422"/>
+<area shape="rect" id="Node000002" href="$classcoverage_1_1parser_1_1AstArcAnalyzer.html#a5d31234e49eea738d451e281422bed93" title=" " alt="" coords="5,5,237,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="782,385,758,333,721,265,669,196,639,165,605,138,562,113,516,91,419,60,323,41,237,31,238,26,324,35,421,54,518,86,565,108,608,134,642,161,673,192,725,262,763,330,787,383"/>
+<area shape="rect" id="Node000003" href="$classcoverage_1_1parser_1_1AstArcAnalyzer.html#aebe2bf72b56eada50b409a327f57f425" title=" " alt="" coords="5,69,237,109"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="777,386,750,346,710,297,662,247,605,205,561,182,514,162,417,131,322,111,237,100,238,94,323,106,418,126,516,157,563,177,608,200,665,243,714,293,754,343,782,383"/>
+<area shape="rect" id="Node000004" href="$classcoverage_1_1parser_1_1AstArcAnalyzer.html#add0bc8fbdb60c6d0125c219e4df5aeaf" title=" " alt="" coords="5,133,237,173"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="770,389,700,329,655,297,606,269,512,232,415,204,321,183,237,169,238,164,322,178,416,198,514,227,608,264,657,292,704,325,774,385"/>
+<area shape="rect" id="Node000005" href="$classcoverage_1_1parser_1_1AstArcAnalyzer.html#aa3585bebd141c210c25a7e6f76254ba8" title=" " alt="" coords="5,325,237,365"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="654,398,606,393,237,359,238,353,607,388,655,393"/>
+<area shape="rect" id="Node000006" href="$classcoverage_1_1parser_1_1AstArcAnalyzer.html#acf38c0914d812407214e0dd7d219d36f" title=" " alt="" coords="5,389,237,429"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="641,412,237,412,237,407,641,407"/>
+<area shape="rect" id="Node000007" href="$classcoverage_1_1parser_1_1AstArcAnalyzer.html#a186281c8333f209d12639c124455b668" title=" " alt="" coords="5,453,237,493"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="648,426,238,465,237,460,648,421"/>
+<area shape="rect" id="Node000008" href="$classcoverage_1_1parser_1_1AstArcAnalyzer.html#a64d1aa4a544b3c40ebc0eba75cd62e78" title=" " alt="" coords="330,571,562,611"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="775,434,705,498,659,532,608,561,563,577,561,572,606,556,656,528,702,494,772,430"/>
+<area shape="rect" id="Node000009" href="$classcoverage_1_1parser_1_1AstArcAnalyzer.html#af638e7e830774dbf755ef0a7185dddbe" title=" " alt="" coords="285,279,607,305"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="753,394,685,365,606,336,503,307,504,302,607,331,687,360,755,389"/>
+<area shape="rect" id="Node000013" href="$classcoverage_1_1parser_1_1AstArcAnalyzer.html#a61e52d1ada2817b4ce313d7a49cfdfba" title=" " alt="" coords="305,644,587,684"/>
+<area shape="poly" id="edge18_Node000001_Node000013" title=" " alt="" coords="782,435,755,477,715,528,666,581,608,625,561,646,559,641,605,620,662,577,711,525,750,474,778,432"/>
+<area shape="rect" id="Node000015" href="$classcoverage_1_1parser_1_1AstArcAnalyzer.html#a0cc54bbd0fd28b9b57eb57303e1293a7" title=" " alt="" coords="305,708,587,748"/>
+<area shape="poly" id="edge20_Node000001_Node000015" title=" " alt="" coords="788,436,765,491,728,563,703,601,675,637,644,670,608,698,586,710,584,706,605,694,640,666,671,633,699,598,723,560,760,489,783,434"/>
+<area shape="rect" id="Node000017" href="$classcoverage_1_1parser_1_1AstArcAnalyzer.html#a4117fc71b9c3a36f93c7fda9b9dba6b6" title=" " alt="" coords="305,507,587,547"/>
+<area shape="poly" id="edge22_Node000001_Node000017" title=" " alt="" coords="755,430,687,459,607,488,534,509,532,504,606,483,685,454,753,425"/>
+<area shape="poly" id="edge9_Node000009_Node000002" title=" " alt="" coords="427,269,397,223,354,167,299,109,268,83,236,60,212,48,215,43,239,55,272,78,303,105,358,163,402,220,432,266"/>
+<area shape="poly" id="edge11_Node000009_Node000003" title=" " alt="" coords="422,271,344,199,292,158,236,124,209,112,211,107,239,119,295,154,348,195,426,268"/>
+<area shape="poly" id="edge12_Node000009_Node000004" title=" " alt="" coords="402,276,284,218,260,202,236,188,205,176,207,171,238,183,263,198,287,214,404,271"/>
+<area shape="poly" id="edge14_Node000009_Node000005" title=" " alt="" coords="355,310,238,329,237,324,354,304"/>
+<area shape="poly" id="edge16_Node000009_Node000006" title=" " alt="" coords="405,313,328,346,238,380,200,392,199,387,236,375,326,341,403,308"/>
+<area shape="poly" id="edge17_Node000009_Node000007" title=" " alt="" coords="422,316,344,379,293,414,238,444,209,456,207,451,236,439,290,409,341,374,419,312"/>
+<area shape="rect" id="Node000010" href="$classcoverage_1_1parser_1_1AstArcAnalyzer.html#a74713d5106015188484b3f6d906fd233" title=" " alt="" coords="5,517,237,557"/>
+<area shape="poly" id="edge10_Node000009_Node000010" title=" " alt="" coords="430,317,399,359,355,410,300,463,239,508,214,520,212,515,236,503,297,459,351,406,395,355,426,314"/>
+<area shape="rect" id="Node000011" href="$classcoverage_1_1parser_1_1AstArcAnalyzer.html#a6db20c12cc4cf13c082756a793816913" title=" " alt="" coords="5,197,237,237"/>
+<area shape="poly" id="edge13_Node000009_Node000011" title=" " alt="" coords="376,279,208,240,210,235,377,274"/>
+<area shape="rect" id="Node000012" href="$classcoverage_1_1parser_1_1AstArcAnalyzer.html#a9dd3b271c4d432023dbe8c7885bbee66" title=" " alt="" coords="5,261,237,301"/>
+<area shape="poly" id="edge15_Node000009_Node000012" title=" " alt="" coords="272,289,238,288,238,282,272,284"/>
+<area shape="rect" id="Node000014" href="$classcoverage_1_1parser_1_1AstArcAnalyzer.html#a5f155081884f95ed3567a897b3b2b27b" title=" " alt="" coords="5,645,237,685"/>
+<area shape="poly" id="edge19_Node000013_Node000014" title=" " alt="" coords="291,667,237,668,237,662,291,662"/>
+<area shape="rect" id="Node000016" href="$classcoverage_1_1parser_1_1AstArcAnalyzer.html#a9a6415f5c027aa00e40eb18ab30b0746" title=" " alt="" coords="5,709,237,749"/>
+<area shape="poly" id="edge21_Node000015_Node000016" title=" " alt="" coords="291,731,237,732,237,726,291,726"/>
+<area shape="poly" id="edge23_Node000017_Node000010" title=" " alt="" coords="291,534,237,536,237,531,291,529"/>
+<area shape="rect" id="Node000018" href="$classcoverage_1_1parser_1_1AstArcAnalyzer.html#a2387ef6182620317e871975128db6fe0" title=" " alt="" coords="5,581,237,621"/>
+<area shape="poly" id="edge24_Node000017_Node000018" title=" " alt="" coords="327,552,286,561,196,584,195,579,285,556,326,547"/>
+</map>

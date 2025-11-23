@@ -3,7 +3,10 @@ from inventory.stock_item import StockItem
 from inventory.ingredient import Ingredient
 from logger import Logger
 
-
+## @brief Управление складом ресторана — центр инвентарной системы.
+#  @details Хранит список позиций склада (StockItem), позволяет добавлять новые ингредиенты,
+#  искать их по описанию, списывать при готовке, проверять остатки и контролировать
+#  минимальные уровни запасов. Интегрируется с системой логирования.
 class Inventory:
     def __init__(self):
         self._items: List[StockItem] = []

@@ -1,0 +1,24 @@
+<map id="_pytest.nodes.Collector" name="_pytest.nodes.Collector">
+<area shape="rect" id="Node000001" title=" " alt="" coords="99,225,273,251"/>
+<area shape="rect" id="Node000007" href="$class__pytest_1_1main_1_1Session.html" title=" " alt="" coords="5,299,167,324"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="160,261,104,301,101,296,157,256"/>
+<area shape="rect" id="Node000008" href="$class__pytest_1_1nodes_1_1FSCollector.html" title=" " alt="" coords="191,299,381,324"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="215,256,271,296,268,301,212,261"/>
+<area shape="rect" id="Node000002" href="$class__pytest_1_1nodes_1_1Node.html" title=" " alt="" coords="168,152,319,177"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="228,190,197,227,193,224,223,186"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="95,79,171,104"/>
+<area shape="poly" id="edge6_Node000001_Node000003" title=" " alt="" coords="140,117,158,176,182,224,177,226,153,178,135,118"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="163,109,227,150,224,154,161,114"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="196,79,285,104"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="244,118,246,152,240,152,239,118"/>
+<area shape="rect" id="Node000005" href="$class__pytest_1_1nodes_1_1NodeMeta.html" title=" " alt="" coords="310,79,494,104"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="365,112,270,154,268,149,363,107"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="345,5,459,31"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="405,44,405,79,399,79,399,44"/>
+<area shape="rect" id="Node000009" href="$class__pytest_1_1nodes_1_1Directory.html" title=" " alt="" coords="105,372,283,397"/>
+<area shape="poly" id="edge9_Node000008_Node000009" title=" " alt="" coords="262,334,211,374,207,370,259,330"/>
+<area shape="rect" id="Node000011" href="$class__pytest_1_1nodes_1_1File.html" title=" " alt="" coords="307,372,447,397"/>
+<area shape="poly" id="edge11_Node000008_Node000011" title=" " alt="" coords="313,330,363,370,360,374,310,335"/>
+<area shape="rect" id="Node000010" href="$class__pytest_1_1main_1_1Dir.html" title=" " alt="" coords="129,445,259,471"/>
+<area shape="poly" id="edge10_Node000009_Node000010" title=" " alt="" coords="197,411,197,445,191,445,191,411"/>
+</map>

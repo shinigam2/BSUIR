@@ -6,6 +6,9 @@ from delivery.address import Address
 from delivery.courier import Courier
 
 
+## @brief Статусы доставки заказа.
+#  @details Перечисление возможных состояний заказа на доставку:
+#  от создания до завершения или отмены.
 class DeliveryStatus(Enum):
     CREATED = "создан"
     ASSIGNED = "назначен курьер"
@@ -15,6 +18,10 @@ class DeliveryStatus(Enum):
     CANCELLED = "отменён"
 
 
+## @brief Заказ на доставку еды клиенту.
+#  @details Связывает основной заказ, адрес доставки и курьера.
+#  Управляет жизненным циклом доставки через статусы из DeliveryStatus.
+#  Поддерживает отметку времени создания и завершения.
 class DeliveryOrder:
     def __init__(self, order: 'Order', address: 'Address'):
         self.id = id(self)

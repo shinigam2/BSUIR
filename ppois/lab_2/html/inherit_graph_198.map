@@ -1,0 +1,77 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" title=" " alt="" coords="204,767,359,793"/>
+<area shape="rect" id="Node000001" href="$class__pytest_1_1warning__types_1_1PytestDeprecationWarning.html" title=" " alt="" coords="478,760,693,800"/>
+<area shape="poly" id="edge551_Node000000_Node000001" title=" " alt="" coords="372,777,478,777,478,783,372,783"/>
+<area shape="rect" id="Node000022" href="$classpip_1_1__vendor_1_1requests_1_1exceptions_1_1FileModeWarning.html" title=" " alt="" coords="467,852,703,892"/>
+<area shape="poly" id="edge553_Node000000_Node000022" title=" " alt="" coords="366,793,405,803,474,826,537,849,535,854,473,831,403,808,365,798"/>
+<area shape="rect" id="Node000002" href="$class__pytest_1_1warning__types_1_1PytestRemovedIn9Warning.html" title=" " alt="" coords="775,760,989,800"/>
+<area shape="poly" id="edge552_Node000001_Node000002" title=" " alt="" coords="707,777,774,777,774,783,707,783"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="223,77,339,102"/>
+<area shape="rect" id="Node000008" href="$class__pytest_1_1warning__types_1_1PytestExperimentalApiWarning.html" title=" " alt="" coords="478,69,693,109"/>
+<area shape="poly" id="edge554_Node000009_Node000008" title=" " alt="" coords="353,87,478,87,478,92,353,92"/>
+<area shape="rect" id="Node000019" title=" " alt="" coords="5,209,111,234"/>
+<area shape="rect" id="Node000003" href="$class__pytest_1_1warning__types_1_1PytestWarning.html" title=" " alt="" coords="174,389,389,429"/>
+<area shape="poly" id="edge555_Node000019_Node000003" title=" " alt="" coords="87,241,258,387,255,391,83,245"/>
+<area shape="rect" id="Node000020" href="$classpluggy_1_1__warnings_1_1PluggyWarning.html" title=" " alt="" coords="164,21,399,46"/>
+<area shape="poly" id="edge571_Node000019_Node000020" title=" " alt="" coords="66,194,99,128,125,92,157,62,194,44,196,48,160,66,129,96,104,131,71,197"/>
+<area shape="poly" id="edge560_Node000003_Node000001" title=" " alt="" coords="292,442,310,507,341,590,363,633,388,674,419,713,454,746,479,761,476,766,450,750,415,716,384,677,358,635,336,592,305,509,287,443"/>
+<area shape="poly" id="edge561_Node000003_Node000008" title=" " alt="" coords="290,375,311,319,344,250,390,179,418,147,450,119,476,105,479,109,454,124,422,151,394,182,349,252,316,321,295,377"/>
+<area shape="rect" id="Node000004" href="$class__pytest_1_1warning__types_1_1PytestAssertRewriteWarning.html" title=" " alt="" coords="478,632,693,672"/>
+<area shape="poly" id="edge556_Node000003_Node000004" title=" " alt="" coords="302,440,327,481,361,529,404,576,453,616,479,629,477,634,451,621,400,580,357,532,323,484,298,443"/>
+<area shape="rect" id="Node000005" href="$class__pytest_1_1warning__types_1_1PytestCacheWarning.html" title=" " alt="" coords="478,696,693,736"/>
+<area shape="poly" id="edge557_Node000003_Node000005" title=" " alt="" coords="296,441,317,495,351,560,396,626,423,656,454,682,479,696,476,701,450,686,420,660,392,630,346,563,313,497,291,443"/>
+<area shape="rect" id="Node000006" href="$class__pytest_1_1warning__types_1_1PytestCollectionWarning.html" title=" " alt="" coords="478,133,693,173"/>
+<area shape="poly" id="edge558_Node000003_Node000006" title=" " alt="" coords="296,376,320,332,354,280,398,227,451,183,477,170,479,174,453,188,402,231,358,283,324,335,300,378"/>
+<area shape="rect" id="Node000007" href="$class__pytest_1_1warning__types_1_1PytestConfigWarning.html" title=" " alt="" coords="478,197,693,237"/>
+<area shape="poly" id="edge559_Node000003_Node000007" title=" " alt="" coords="305,377,366,311,406,276,451,247,478,235,480,240,453,252,410,280,370,315,308,380"/>
+<area shape="rect" id="Node000010" href="$class__pytest_1_1warning__types_1_1PytestFDWarning.html" title=" " alt="" coords="478,261,693,301"/>
+<area shape="poly" id="edge562_Node000003_Node000010" title=" " alt="" coords="323,379,382,344,451,311,487,299,488,304,453,316,385,349,326,384"/>
+<area shape="rect" id="Node000011" href="$class__pytest_1_1warning__types_1_1PytestReturnNotNoneWarning.html" title=" " alt="" coords="478,325,693,365"/>
+<area shape="poly" id="edge563_Node000003_Node000011" title=" " alt="" coords="390,384,489,363,490,368,391,389"/>
+<area shape="rect" id="Node000012" href="$class__pytest_1_1warning__types_1_1PytestUnhandledThreadExceptionWarning.html" title=" " alt="" coords="458,389,713,429"/>
+<area shape="poly" id="edge564_Node000003_Node000012" title=" " alt="" coords="403,407,458,407,458,412,403,412"/>
+<area shape="rect" id="Node000013" href="$class__pytest_1_1warning__types_1_1PytestUnknownMarkWarning.html" title=" " alt="" coords="478,453,693,493"/>
+<area shape="poly" id="edge565_Node000003_Node000013" title=" " alt="" coords="391,430,490,451,489,456,390,435"/>
+<area shape="rect" id="Node000014" href="$class__pytest_1_1warning__types_1_1PytestUnraisableExceptionWarning.html" title=" " alt="" coords="478,517,693,557"/>
+<area shape="poly" id="edge566_Node000003_Node000014" title=" " alt="" coords="326,435,385,470,453,503,488,515,487,520,451,508,382,475,323,439"/>
+<area shape="rect" id="Node000015" href="$classpytest__cov_1_1PytestCovWarning.html" title=" " alt="" coords="478,582,693,607"/>
+<area shape="poly" id="edge567_Node000003_Node000015" title=" " alt="" coords="308,439,369,505,409,539,453,567,486,580,484,584,451,572,406,543,365,509,304,442"/>
+<area shape="rect" id="Node000016" href="$classpytest__cov_1_1CentralCovContextWarning.html" title=" " alt="" coords="773,632,991,672"/>
+<area shape="poly" id="edge568_Node000015_Node000016" title=" " alt="" coords="667,607,719,617,780,629,779,635,718,623,666,613"/>
+<area shape="rect" id="Node000017" href="$classpytest__cov_1_1CovDisabledWarning.html" title=" " alt="" coords="767,533,997,558"/>
+<area shape="poly" id="edge569_Node000015_Node000017" title=" " alt="" coords="676,577,804,555,805,561,676,582"/>
+<area shape="rect" id="Node000018" href="$classpytest__cov_1_1CovReportWarning.html" title=" " alt="" coords="773,582,991,607"/>
+<area shape="poly" id="edge570_Node000015_Node000018" title=" " alt="" coords="706,592,773,592,773,597,706,597"/>
+<area shape="rect" id="Node000021" href="$classpluggy_1_1__warnings_1_1PluggyTeardownRaisedWarning.html" title=" " alt="" coords="463,5,707,45"/>
+<area shape="poly" id="edge572_Node000020_Node000021" title=" " alt="" coords="412,27,463,26,463,31,412,33"/>
+<area shape="rect" id="Node000025" title=" " alt="" coords="21,953,95,978"/>
+<area shape="rect" id="Node000026" href="$classcoverage_1_1exceptions_1_1CoverageWarning.html" title=" " alt="" coords="170,817,393,857"/>
+<area shape="poly" id="edge573_Node000025_Node000026" title=" " alt="" coords="75,940,111,903,157,867,184,855,186,860,160,872,114,907,79,944"/>
+<area shape="rect" id="Node000027" href="$classpip_1_1__internal_1_1utils_1_1deprecation_1_1PipDeprecationWarning.html" title=" " alt="" coords="171,881,391,921"/>
+<area shape="poly" id="edge574_Node000025_Node000027" title=" " alt="" coords="108,946,158,931,201,919,202,924,159,936,109,951"/>
+<area shape="rect" id="Node000028" href="$classpip_1_1__vendor_1_1pkg__resources_1_1PkgResourcesDeprecationWarning.html" title=" " alt="" coords="159,945,404,985"/>
+<area shape="poly" id="edge575_Node000025_Node000028" title=" " alt="" coords="109,963,159,963,159,968,109,968"/>
+<area shape="rect" id="Node000023" href="$classpip_1_1__vendor_1_1requests_1_1exceptions_1_1RequestsWarning.html" title=" " alt="" coords="163,1009,399,1049"/>
+<area shape="poly" id="edge576_Node000025_Node000023" title=" " alt="" coords="109,979,159,995,202,1007,201,1012,158,1000,108,984"/>
+<area shape="rect" id="Node000029" href="$classpip_1_1__vendor_1_1urllib3_1_1exceptions_1_1HTTPWarning.html" title=" " alt="" coords="171,1105,392,1145"/>
+<area shape="poly" id="edge579_Node000025_Node000029" title=" " alt="" coords="82,987,117,1023,160,1059,198,1083,236,1103,233,1107,195,1088,157,1063,113,1027,78,991"/>
+<area shape="poly" id="edge577_Node000023_Node000022" title=" " alt="" coords="385,1002,403,995,554,890,557,894,405,1000,387,1007"/>
+<area shape="rect" id="Node000024" href="$classpip_1_1__vendor_1_1requests_1_1exceptions_1_1RequestsDependencyWarning.html" title=" " alt="" coords="467,977,703,1017"/>
+<area shape="poly" id="edge578_Node000023_Node000024" title=" " alt="" coords="413,1013,467,1007,467,1012,414,1018"/>
+<area shape="rect" id="Node000030" href="$classpip_1_1__vendor_1_1urllib3_1_1contrib_1_1appengine_1_1AppEnginePlatformWarning.html" title=" " alt="" coords="452,1233,719,1273"/>
+<area shape="poly" id="edge580_Node000029_Node000030" title=" " alt="" coords="326,1151,385,1186,453,1219,488,1231,487,1236,451,1224,382,1191,323,1155"/>
+<area shape="rect" id="Node000031" href="$classpip_1_1__vendor_1_1urllib3_1_1exceptions_1_1DependencyWarning.html" title=" " alt="" coords="475,1041,696,1081"/>
+<area shape="poly" id="edge581_Node000029_Node000031" title=" " alt="" coords="390,1100,489,1079,490,1084,391,1105"/>
+<area shape="rect" id="Node000032" href="$classpip_1_1__vendor_1_1urllib3_1_1exceptions_1_1SNIMissingWarning.html" title=" " alt="" coords="475,1105,696,1145"/>
+<area shape="poly" id="edge582_Node000029_Node000032" title=" " alt="" coords="406,1123,474,1123,474,1128,406,1128"/>
+<area shape="rect" id="Node000033" href="$classpip_1_1__vendor_1_1urllib3_1_1exceptions_1_1SecurityWarning.html" title=" " alt="" coords="475,1169,696,1209"/>
+<area shape="poly" id="edge583_Node000029_Node000033" title=" " alt="" coords="391,1146,490,1167,489,1172,390,1151"/>
+<area shape="rect" id="Node000034" href="$classpip_1_1__vendor_1_1urllib3_1_1exceptions_1_1InsecurePlatformWarning.html" title=" " alt="" coords="771,1073,993,1113"/>
+<area shape="poly" id="edge584_Node000033_Node000034" title=" " alt="" coords="698,1163,717,1155,741,1139,765,1123,796,1111,798,1116,768,1128,744,1144,720,1160,700,1167"/>
+<area shape="rect" id="Node000035" href="$classpip_1_1__vendor_1_1urllib3_1_1exceptions_1_1InsecureRequestWarning.html" title=" " alt="" coords="771,1137,993,1177"/>
+<area shape="poly" id="edge585_Node000033_Node000035" title=" " alt="" coords="709,1173,771,1167,771,1172,710,1179"/>
+<area shape="rect" id="Node000036" href="$classpip_1_1__vendor_1_1urllib3_1_1exceptions_1_1SubjectAltNameWarning.html" title=" " alt="" coords="771,1201,993,1241"/>
+<area shape="poly" id="edge586_Node000033_Node000036" title=" " alt="" coords="710,1200,771,1207,771,1212,709,1205"/>
+<area shape="rect" id="Node000037" href="$classpip_1_1__vendor_1_1urllib3_1_1exceptions_1_1SystemTimeWarning.html" title=" " alt="" coords="771,1265,993,1305"/>
+<area shape="poly" id="edge587_Node000033_Node000037" title=" " alt="" coords="700,1211,720,1219,744,1235,768,1251,798,1263,796,1268,765,1256,741,1239,717,1224,698,1216"/>
+</map>

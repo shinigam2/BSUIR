@@ -1,12 +1,12 @@
-"""
-Блюдо в меню.
-"""
-
 from typing import Set, List, Optional
 from menu.ingredient import Ingredient
 from menu.allergen import Allergen
 
-
+## @brief Блюдо из меню ресторана.
+#  @details Содержит название, цену, время готовки, список ингредиентов, 
+#  аллергены и статус доступности. Используется для формирования заказов
+#  и отображения в меню. Поддерживает динамическое добавление аллергенов
+#  и проверку их наличия.
 class Dish:
     def __init__(
         self,

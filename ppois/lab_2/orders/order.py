@@ -1,8 +1,3 @@
-"""
-Заказ в ресторане.
-Статусы: created → confirmed → preparing → ready → served → paid → completed
-"""
-
 from enum import Enum
 from typing import List, Optional
 from datetime import datetime
@@ -13,7 +8,9 @@ from dining.table import Table
 from dining.customer import Customer
 from staff.base import Worker
 
-
+## @brief Статусы жизненного цикла заказа в ресторане.
+#  @details Определяет последовательные состояния заказа:
+#  от создания официантом до завершения после оплаты и уборки.
 class OrderStatus(Enum):
     CREATED = "создан"
     CONFIRMED = "подтверждён"
@@ -23,7 +20,11 @@ class OrderStatus(Enum):
     PAID = "оплачен"
     COMPLETED = "завершён"
 
-
+## @brief Заказ в ресторане — центральный элемент бизнес-логики.
+#  @details Связывает столик, клиента, официанта и список блюд (OrderItem).
+#  Управляет жизненным циклом через строгую последовательность статусов.
+#  Поддерживает расчёт итоговой стоимости, оплату через финансовые методы
+#  и валидацию операций в зависимости от текущего состояния.
 class Order:
     def __init__(
         self,

@@ -1,12 +1,11 @@
-"""
-Категория блюд: салаты, горячее, десерты и т.д.
-"""
-
 from typing import List
 from menu.dish import Dish
 from exceptions import EntityNotFoundError
 
-
+## @brief Категория блюд в меню ресторана.
+#  @details Группирует блюда по типу (например, «Салаты», «Горячие блюда», «Десерты»).
+#  Управляет списком блюд, проверяет их доступность и позволяет искать по названию.
+#  Используется в составе полного меню ресторана.
 class Category:
     def __init__(self, name: str):
         self.name = name

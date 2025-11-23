@@ -1,0 +1,22 @@
+<map id="_pytest.main.Session" name="_pytest.main.Session">
+<area shape="rect" id="Node000001" title=" " alt="" coords="219,345,380,371"/>
+<area shape="rect" id="Node000002" href="$class__pytest_1_1nodes_1_1Collector.html" title=" " alt="" coords="5,250,180,275"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="132,279,275,343,273,348,130,283"/>
+<area shape="rect" id="Node000003" href="$class__pytest_1_1nodes_1_1Node.html" title=" " alt="" coords="115,168,265,193"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="167,204,108,252,105,248,164,200"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="39,80,115,105"/>
+<area shape="poly" id="edge8_Node000002_Node000004" title=" " alt="" coords="82,119,94,249,89,250,76,119"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="104,111,176,166,173,170,101,116"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="139,80,228,105"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="188,119,192,167,186,168,183,119"/>
+<area shape="rect" id="Node000006" href="$class__pytest_1_1nodes_1_1NodeMeta.html" title=" " alt="" coords="253,80,437,105"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="313,114,212,170,210,165,311,110"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="288,5,401,31"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="347,45,347,80,342,80,342,45"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="461,80,575,105"/>
+<area shape="poly" id="edge7_Node000003_Node000008" title=" " alt="" coords="462,111,234,171,233,165,460,106"/>
+<area shape="rect" id="Node000009" href="$class__pytest_1_1runner_1_1SetupState.html" title=" " alt="" coords="204,250,395,275"/>
+<area shape="poly" id="edge9_Node000001_Node000009" title=" " alt="" coords="302,289,302,345,297,345,297,289"/>
+<area shape="rect" id="Node000010" href="$class__pytest_1_1fixtures_1_1FixtureManager.html" title=" " alt="" coords="419,243,591,283"/>
+<area shape="poly" id="edge10_Node000001_Node000010" title=" " alt="" coords="457,291,387,324,330,348,328,343,385,319,454,286"/>
+</map>

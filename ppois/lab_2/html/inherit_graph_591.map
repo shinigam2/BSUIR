@@ -1,0 +1,59 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" title=" " alt="" coords="5,415,145,441"/>
+<area shape="rect" id="Node000001" href="$classpip_1_1__vendor_1_1pygments_1_1formatters_1_1__automodule.html" title=" " alt="" coords="193,105,436,145"/>
+<area shape="poly" id="edge2218_Node000000_Node000001" title=" " alt="" coords="78,401,88,349,109,283,143,214,165,183,192,155,209,143,212,148,195,159,169,186,147,217,114,285,94,350,83,402"/>
+<area shape="rect" id="Node000002" href="$classpip_1_1__vendor_1_1pygments_1_1lexers_1_1__automodule.html" title=" " alt="" coords="208,169,421,209"/>
+<area shape="poly" id="edge2219_Node000000_Node000002" title=" " alt="" coords="82,401,96,361,119,312,150,262,170,239,192,219,211,207,214,212,195,223,174,243,155,265,123,314,101,363,87,403"/>
+<area shape="rect" id="Node000003" href="$classpip_1_1__vendor_1_1six_1_1Module__six__moves__urllib.html" title=" " alt="" coords="229,233,401,273"/>
+<area shape="poly" id="edge2220_Node000000_Node000003" title=" " alt="" coords="88,402,129,342,158,310,192,283,227,266,230,271,195,288,162,314,133,345,92,405"/>
+<area shape="rect" id="Node000004" href="$classpip_1_1__vendor_1_1six_1_1__LazyModule.html" title=" " alt="" coords="210,298,419,323"/>
+<area shape="poly" id="edge2221_Node000000_Node000004" title=" " alt="" coords="109,406,192,362,282,321,284,326,195,366,112,411"/>
+<area shape="rect" id="Node000011" href="$classpip_1_1__vendor_1_1urllib3_1_1packages_1_1six_1_1Module__six__moves__urllib.html" title=" " alt="" coords="197,376,432,416"/>
+<area shape="poly" id="edge2228_Node000000_Node000011" title=" " alt="" coords="159,414,197,409,197,414,160,419"/>
+<area shape="rect" id="Node000012" href="$classpip_1_1__vendor_1_1urllib3_1_1packages_1_1six_1_1__LazyModule.html" title=" " alt="" coords="197,440,432,480"/>
+<area shape="poly" id="edge2229_Node000000_Node000012" title=" " alt="" coords="160,437,197,442,197,447,159,442"/>
+<area shape="rect" id="Node000019" href="$classpygments_1_1formatters_1_1__automodule.html" title=" " alt="" coords="233,504,397,544"/>
+<area shape="poly" id="edge2236_Node000000_Node000019" title=" " alt="" coords="110,446,149,468,194,490,233,503,232,508,192,494,147,473,107,450"/>
+<area shape="rect" id="Node000020" href="$classpygments_1_1lexers_1_1__automodule.html" title=" " alt="" coords="205,569,424,594"/>
+<area shape="poly" id="edge2237_Node000000_Node000020" title=" " alt="" coords="94,451,135,504,163,531,195,554,224,566,222,571,192,558,160,535,131,507,90,454"/>
+<area shape="rect" id="Node000021" href="$classsix_1_1Module__six__moves__urllib.html" title=" " alt="" coords="229,619,400,659"/>
+<area shape="poly" id="edge2238_Node000000_Node000021" title=" " alt="" coords="89,452,105,487,128,528,158,569,195,603,230,621,228,626,192,608,154,572,123,531,100,489,84,455"/>
+<area shape="rect" id="Node000022" href="$classsix_1_1__LazyModule.html" title=" " alt="" coords="249,895,380,921"/>
+<area shape="poly" id="edge2239_Node000000_Node000022" title=" " alt="" coords="91,452,196,669,309,894,304,896,191,672,86,454"/>
+<area shape="rect" id="Node000005" href="$classpip_1_1__vendor_1_1six_1_1Module__six__moves__urllib__error.html" title=" " alt="" coords="530,5,707,45"/>
+<area shape="poly" id="edge2222_Node000004_Node000005" title=" " alt="" coords="429,288,434,284,454,256,462,229,462,201,458,172,454,143,454,114,462,84,482,55,504,39,529,29,531,34,506,44,486,59,467,87,459,114,459,143,463,171,467,200,467,230,459,259,438,287,432,292"/>
+<area shape="rect" id="Node000006" href="$classpip_1_1__vendor_1_1six_1_1Module__six__moves__urllib__parse.html" title=" " alt="" coords="527,69,710,109"/>
+<area shape="poly" id="edge2223_Node000004_Node000006" title=" " alt="" coords="428,289,434,283,449,264,457,245,458,204,459,161,466,140,482,119,503,105,526,95,528,100,505,109,486,123,471,143,464,162,463,204,462,246,454,267,438,287,431,293"/>
+<area shape="rect" id="Node000007" href="$classpip_1_1__vendor_1_1six_1_1Module__six__moves__urllib__request.html" title=" " alt="" coords="521,133,716,173"/>
+<area shape="poly" id="edge2224_Node000004_Node000007" title=" " alt="" coords="425,290,434,283,445,272,452,260,458,235,463,209,470,196,482,183,520,163,522,168,486,187,475,199,468,211,463,236,457,262,450,275,438,287,428,294"/>
+<area shape="rect" id="Node000008" href="$classpip_1_1__vendor_1_1six_1_1Module__six__moves__urllib__response.html" title=" " alt="" coords="516,197,721,237"/>
+<area shape="poly" id="edge2225_Node000004_Node000008" title=" " alt="" coords="411,292,435,283,449,275,458,266,468,256,483,247,515,235,517,240,485,252,471,260,462,269,452,279,437,288,413,297"/>
+<area shape="rect" id="Node000009" href="$classpip_1_1__vendor_1_1six_1_1Module__six__moves__urllib__robotparser.html" title=" " alt="" coords="508,261,729,301"/>
+<area shape="poly" id="edge2226_Node000004_Node000009" title=" " alt="" coords="433,297,508,289,508,295,433,302"/>
+<area shape="rect" id="Node000010" href="$classpip_1_1__vendor_1_1six_1_1__MovedItems.html" title=" " alt="" coords="513,326,725,351"/>
+<area shape="poly" id="edge2227_Node000004_Node000010" title=" " alt="" coords="433,319,513,326,512,332,433,324"/>
+<area shape="rect" id="Node000013" href="$classpip_1_1__vendor_1_1urllib3_1_1packages_1_1six_1_1Module__six__moves__urllib__error.html" title=" " alt="" coords="501,376,736,416"/>
+<area shape="poly" id="edge2230_Node000012_Node000013" title=" " alt="" coords="423,435,523,413,524,419,424,440"/>
+<area shape="rect" id="Node000014" href="$classpip_1_1__vendor_1_1urllib3_1_1packages_1_1six_1_1Module__six__moves__urllib__parse.html" title=" " alt="" coords="501,440,736,480"/>
+<area shape="poly" id="edge2231_Node000012_Node000014" title=" " alt="" coords="445,457,501,457,501,463,445,463"/>
+<area shape="rect" id="Node000015" href="$classpip_1_1__vendor_1_1urllib3_1_1packages_1_1six_1_1Module__six__moves__urllib__request.html" title=" " alt="" coords="497,504,740,544"/>
+<area shape="poly" id="edge2232_Node000012_Node000015" title=" " alt="" coords="424,480,524,501,523,507,423,485"/>
+<area shape="rect" id="Node000016" href="$classpip_1_1__vendor_1_1urllib3_1_1packages_1_1six_1_1Module__six__moves__urllib__response.html" title=" " alt="" coords="492,568,745,608"/>
+<area shape="poly" id="edge2233_Node000012_Node000016" title=" " alt="" coords="427,484,438,490,454,506,462,523,470,539,486,554,508,566,505,570,482,558,466,542,458,525,450,509,434,494,425,488"/>
+<area shape="rect" id="Node000017" href="$classpip_1_1__vendor_1_1urllib3_1_1packages_1_1six_1_1Module__six__moves__urllib__robotparser.html" title=" " alt="" coords="484,632,753,672"/>
+<area shape="poly" id="edge2234_Node000012_Node000017" title=" " alt="" coords="433,486,438,490,451,506,459,523,462,556,466,588,473,603,486,618,502,630,499,634,482,622,468,606,461,589,457,557,454,524,447,509,434,494,429,490"/>
+<area shape="rect" id="Node000018" href="$classpip_1_1__vendor_1_1urllib3_1_1packages_1_1six_1_1__MovedItems.html" title=" " alt="" coords="501,696,736,736"/>
+<area shape="poly" id="edge2235_Node000012_Node000018" title=" " alt="" coords="434,486,438,490,456,515,463,539,464,564,462,589,460,613,461,636,469,659,486,682,503,695,499,699,482,686,464,662,456,637,455,613,457,588,459,564,458,540,451,517,434,494,430,490"/>
+<area shape="rect" id="Node000023" href="$classsix_1_1Module__six__moves__urllib__error.html" title=" " alt="" coords="533,760,704,800"/>
+<area shape="poly" id="edge2240_Node000022_Node000023" title=" " alt="" coords="344,885,407,847,483,810,532,794,534,799,485,814,409,852,347,890"/>
+<area shape="rect" id="Node000024" href="$classsix_1_1Module__six__moves__urllib__parse.html" title=" " alt="" coords="533,824,704,864"/>
+<area shape="poly" id="edge2241_Node000022_Node000024" title=" " alt="" coords="388,890,532,859,534,865,390,895"/>
+<area shape="rect" id="Node000025" href="$classsix_1_1Module__six__moves__urllib__request.html" title=" " alt="" coords="533,888,704,928"/>
+<area shape="poly" id="edge2242_Node000022_Node000025" title=" " alt="" coords="394,905,533,905,533,911,394,911"/>
+<area shape="rect" id="Node000026" href="$classsix_1_1Module__six__moves__urllib__response.html" title=" " alt="" coords="533,952,704,992"/>
+<area shape="poly" id="edge2243_Node000022_Node000026" title=" " alt="" coords="390,921,534,951,532,957,388,926"/>
+<area shape="rect" id="Node000027" href="$classsix_1_1Module__six__moves__urllib__robotparser.html" title=" " alt="" coords="533,1016,704,1056"/>
+<area shape="poly" id="edge2244_Node000022_Node000027" title=" " alt="" coords="347,926,409,964,485,1002,534,1017,532,1022,483,1006,407,969,344,931"/>
+<area shape="rect" id="Node000028" href="$classsix_1_1__MovedItems.html" title=" " alt="" coords="552,1081,685,1106"/>
+<area shape="poly" id="edge2245_Node000022_Node000028" title=" " alt="" coords="335,930,396,999,438,1035,485,1066,518,1078,552,1086,551,1091,517,1083,483,1070,435,1040,393,1003,331,934"/>
+</map>

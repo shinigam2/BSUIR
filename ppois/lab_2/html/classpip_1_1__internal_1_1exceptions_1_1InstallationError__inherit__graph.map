@@ -1,0 +1,46 @@
+<map id="pip._internal.exceptions.InstallationError" name="pip._internal.exceptions.InstallationError">
+<area shape="rect" id="Node000001" title=" " alt="" coords="371,479,553,519"/>
+<area shape="rect" id="Node000004" href="$classpip_1_1__internal_1_1exceptions_1_1DistributionNotFound.html" title=" " alt="" coords="643,76,826,116"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="463,465,473,394,495,302,513,254,536,207,564,164,600,126,620,112,642,103,644,108,622,117,603,130,569,167,540,210,518,256,500,304,478,395,468,465"/>
+<area shape="rect" id="Node000005" href="$classpip_1_1__internal_1_1exceptions_1_1HashError.html" title=" " alt="" coords="643,140,826,180"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="466,465,479,405,504,331,522,292,543,255,569,220,600,190,620,177,642,168,644,173,622,182,603,194,573,224,548,258,527,295,509,333,485,407,471,466"/>
+<area shape="rect" id="Node000011" href="$classpip_1_1__internal_1_1exceptions_1_1HashErrors.html" title=" " alt="" coords="643,204,826,244"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="470,465,487,417,514,360,551,302,574,276,600,254,620,242,642,233,644,238,623,246,603,258,578,280,556,306,519,362,492,419,475,466"/>
+<area shape="rect" id="Node000012" href="$classpip_1_1__internal_1_1exceptions_1_1InstallationSubprocessError.html" title=" " alt="" coords="635,268,835,308"/>
+<area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="478,465,527,394,561,357,600,324,637,306,640,310,603,329,565,360,531,397,483,468"/>
+<area shape="rect" id="Node000013" href="$classpip_1_1__internal_1_1exceptions_1_1MetadataGenerationFailed.html" title=" " alt="" coords="927,325,1122,365"/>
+<area shape="poly" id="edge16_Node000001_Node000013" title=" " alt="" coords="484,466,533,414,565,388,600,368,641,353,683,342,770,330,854,327,927,331,927,336,853,332,770,335,684,348,643,358,602,373,568,393,536,418,488,470"/>
+<area shape="rect" id="Node000014" href="$classpip_1_1__internal_1_1exceptions_1_1InvalidSchemeCombination.html" title=" " alt="" coords="634,383,835,423"/>
+<area shape="poly" id="edge13_Node000001_Node000014" title=" " alt="" coords="512,470,600,432,640,420,641,425,602,437,514,475"/>
+<area shape="rect" id="Node000015" href="$classpip_1_1__internal_1_1exceptions_1_1InvalidWheel.html" title=" " alt="" coords="643,447,826,487"/>
+<area shape="poly" id="edge14_Node000001_Node000015" title=" " alt="" coords="567,484,643,475,643,480,567,489"/>
+<area shape="rect" id="Node000016" href="$classpip_1_1__internal_1_1exceptions_1_1InvalidWheelFilename.html" title=" " alt="" coords="643,511,826,551"/>
+<area shape="poly" id="edge15_Node000001_Node000016" title=" " alt="" coords="567,508,643,517,643,523,567,514"/>
+<area shape="rect" id="Node000017" href="$classpip_1_1__internal_1_1exceptions_1_1MetadataInconsistent.html" title=" " alt="" coords="643,575,826,615"/>
+<area shape="poly" id="edge17_Node000001_Node000017" title=" " alt="" coords="514,522,602,560,644,573,642,578,600,565,512,527"/>
+<area shape="rect" id="Node000018" href="$classpip_1_1__internal_1_1exceptions_1_1RequirementsFileParseError.html" title=" " alt="" coords="633,639,836,679"/>
+<area shape="poly" id="edge18_Node000001_Node000018" title=" " alt="" coords="490,528,539,578,570,603,603,624,634,638,632,643,600,629,566,607,535,582,486,531"/>
+<area shape="rect" id="Node000019" href="$classpip_1_1__internal_1_1exceptions_1_1UnsupportedPythonVersion.html" title=" " alt="" coords="635,703,834,743"/>
+<area shape="poly" id="edge19_Node000001_Node000019" title=" " alt="" coords="480,530,500,568,527,611,562,653,603,688,636,705,634,710,600,693,558,657,523,614,495,570,475,533"/>
+<area shape="rect" id="Node000020" href="$classpip_1_1__internal_1_1exceptions_1_1UnsupportedWheel.html" title=" " alt="" coords="643,767,826,807"/>
+<area shape="poly" id="edge20_Node000001_Node000020" title=" " alt="" coords="474,531,491,581,517,641,554,702,577,729,603,753,622,764,644,773,642,778,620,769,600,757,573,733,550,705,512,644,486,583,469,533"/>
+<area shape="rect" id="Node000021" href="$classpip_1_1__internal_1_1exceptions_1_1UserInstallationInvalid.html" title=" " alt="" coords="643,831,826,871"/>
+<area shape="poly" id="edge21_Node000001_Node000021" title=" " alt="" coords="470,532,483,593,507,671,525,711,546,750,572,786,603,817,622,829,644,838,642,843,620,834,600,821,568,789,542,753,520,713,502,673,478,595,465,533"/>
+<area shape="rect" id="Node000022" href="$classpip_1_1__internal_1_1operations_1_1install_1_1wheel_1_1MissingCallableSuffix.html" title=" " alt="" coords="601,895,868,935"/>
+<area shape="poly" id="edge22_Node000001_Node000022" title=" " alt="" coords="468,532,477,605,499,699,516,749,539,797,568,842,603,881,620,892,616,897,600,885,563,845,534,800,511,751,493,701,471,606,463,533"/>
+<area shape="rect" id="Node000002" href="$classpip_1_1__internal_1_1exceptions_1_1PipError.html" title=" " alt="" coords="140,479,323,519"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="336,496,370,496,370,501,336,501"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="5,486,92,511"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="106,496,140,496,140,501,106,501"/>
+<area shape="rect" id="Node000006" href="$classpip_1_1__internal_1_1exceptions_1_1DirectoryUrlHashUnsupported.html" title=" " alt="" coords="916,5,1133,45"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="838,141,866,126,882,110,890,92,898,73,914,55,935,43,938,48,918,59,902,76,895,94,887,112,870,130,840,146"/>
+<area shape="rect" id="Node000007" href="$classpip_1_1__internal_1_1exceptions_1_1HashMismatch.html" title=" " alt="" coords="933,69,1116,109"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="832,134,867,125,942,107,944,112,869,131,833,139"/>
+<area shape="rect" id="Node000008" href="$classpip_1_1__internal_1_1exceptions_1_1HashMissing.html" title=" " alt="" coords="933,133,1116,173"/>
+<area shape="poly" id="edge7_Node000005_Node000008" title=" " alt="" coords="839,155,933,153,933,158,840,160"/>
+<area shape="rect" id="Node000009" href="$classpip_1_1__internal_1_1exceptions_1_1HashUnpinned.html" title=" " alt="" coords="933,197,1116,237"/>
+<area shape="poly" id="edge8_Node000005_Node000009" title=" " alt="" coords="840,178,934,197,933,202,839,183"/>
+<area shape="rect" id="Node000010" href="$classpip_1_1__internal_1_1exceptions_1_1VcsHashUnsupported.html" title=" " alt="" coords="933,261,1116,301"/>
+<area shape="poly" id="edge9_Node000005_Node000010" title=" " alt="" coords="840,176,869,190,886,204,894,219,903,233,918,247,940,259,937,264,914,252,899,237,890,222,881,207,867,194,838,180"/>
+<area shape="poly" id="edge12_Node000012_Node000013" title=" " alt="" coords="849,308,928,324,927,329,847,313"/>
+</map>

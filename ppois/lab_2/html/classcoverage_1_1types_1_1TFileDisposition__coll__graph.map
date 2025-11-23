@@ -1,0 +1,14 @@
+<map id="coverage.types.TFileDisposition" name="coverage.types.TFileDisposition">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,392,236,417"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="9,304,83,329"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="67,338,112,390,108,393,63,342"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="123,5,161,31"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="136,45,127,77,123,112,123,318,123,392,118,392,118,318,118,112,122,76,131,43"/>
+<area shape="rect" id="Node000006" href="$classcoverage_1_1plugin_1_1CoveragePlugin.html" title=" " alt="" coords="217,93,409,133"/>
+<area shape="poly" id="edge6_Node000006_Node000003" title=" " alt="" coords="175,34,279,91,277,96,172,39"/>
+<area shape="rect" id="Node000004" href="$classcoverage_1_1plugin_1_1FileTracer.html" title=" " alt="" coords="217,304,409,329"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="275,338,148,394,146,389,273,333"/>
+<area shape="rect" id="Node000005" href="$classcoverage_1_1plugin_1_1CoveragePluginBase.html" title=" " alt="" coords="275,205,467,245"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="354,258,322,305,318,302,349,255"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="332,144,364,204,359,206,327,147"/>
+</map>

@@ -1,0 +1,21 @@
+<map id="coverage.exceptions.CoverageException" name="coverage.exceptions.CoverageException">
+<area shape="rect" id="Node000001" title=" " alt="" coords="140,191,363,231"/>
+<area shape="rect" id="Node000003" href="$classcoverage_1_1exceptions_1_1ConfigError.html" title=" " alt="" coords="424,5,627,45"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="274,178,331,116,369,83,409,55,435,43,437,48,412,60,372,87,335,120,278,182"/>
+<area shape="rect" id="Node000004" href="$classcoverage_1_1exceptions_1_1DataError.html" title=" " alt="" coords="429,69,621,109"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="293,181,348,149,410,119,443,107,445,112,412,124,350,154,296,186"/>
+<area shape="rect" id="Node000005" href="$classcoverage_1_1exceptions_1_1NoDataError.html" title=" " alt="" coords="420,133,631,173"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="360,185,429,171,430,176,361,190"/>
+<area shape="rect" id="Node000006" href="$classcoverage_1_1exceptions_1_1NoSource.html" title=" " alt="" coords="414,198,637,223"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="376,208,414,208,414,213,376,213"/>
+<area shape="rect" id="Node000008" href="$classcoverage_1_1exceptions_1_1NotPython.html" title=" " alt="" coords="411,247,640,273"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="377,231,455,245,454,250,376,236"/>
+<area shape="rect" id="Node000009" href="$classcoverage_1_1exceptions_1_1PluginError.html" title=" " alt="" coords="425,297,626,337"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="304,235,412,283,447,295,445,300,410,288,302,239"/>
+<area shape="rect" id="Node000010" href="$classcoverage_1_1exceptions_1_1__ExceptionDuringRun.html" title=" " alt="" coords="445,361,606,401"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="281,239,338,294,374,323,412,347,445,361,443,366,409,352,371,327,334,298,277,243"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,198,92,223"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="106,208,140,208,140,213,106,213"/>
+<area shape="rect" id="Node000007" href="$classcoverage_1_1exceptions_1_1NoCode.html" title=" " alt="" coords="688,198,900,223"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="650,208,688,208,688,213,650,213"/>
+</map>

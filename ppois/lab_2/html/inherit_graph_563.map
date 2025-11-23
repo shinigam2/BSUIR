@@ -1,0 +1,35 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" title=" " alt="" coords="5,525,87,550"/>
+<area shape="rect" id="Node000001" href="$classclick_1_1__winconsole_1_1Py__buffer.html" title=" " alt="" coords="190,5,346,45"/>
+<area shape="poly" id="edge2137_Node000000_Node000001" title=" " alt="" coords="46,511,52,411,67,275,78,206,93,143,111,91,133,56,159,37,189,26,191,31,161,42,137,59,116,93,98,144,84,207,72,275,58,411,51,511"/>
+<area shape="rect" id="Node000002" href="$classcolorama_1_1win32_1_1CONSOLE__SCREEN__BUFFER__INFO.html" title=" " alt="" coords="172,69,364,109"/>
+<area shape="poly" id="edge2138_Node000000_Node000002" title=" " alt="" coords="47,511,55,423,71,306,97,194,113,150,133,120,150,106,171,96,173,101,153,110,137,123,118,152,102,195,76,307,60,424,52,511"/>
+<area shape="rect" id="Node000003" href="$classpip_1_1__vendor_1_1colorama_1_1win32_1_1CONSOLE__SCREEN__BUFFER__INFO.html" title=" " alt="" coords="147,133,389,173"/>
+<area shape="poly" id="edge2139_Node000000_Node000003" title=" " alt="" coords="48,511,58,435,76,337,101,245,116,208,133,184,148,171,151,176,137,187,120,211,106,246,81,338,63,436,53,511"/>
+<area shape="rect" id="Node000004" href="$classpip_1_1__vendor_1_1rich_1_1__win32__console_1_1CONSOLE__SCREEN__BUFFER__INFO.html" title=" " alt="" coords="166,198,370,253"/>
+<area shape="poly" id="edge2140_Node000000_Node000004" title=" " alt="" coords="45,511,50,459,64,393,75,358,90,324,109,292,133,263,164,242,167,247,136,267,113,295,95,326,80,360,69,394,56,460,51,511"/>
+<area shape="rect" id="Node000005" href="$classpip_1_1__vendor_1_1truststore_1_1__windows_1_1CERT__CHAIN__CONTEXT.html" title=" " alt="" coords="147,277,389,317"/>
+<area shape="poly" id="edge2141_Node000000_Node000005" title=" " alt="" coords="48,510,57,469,72,420,97,370,113,347,133,327,151,315,154,320,136,331,117,351,101,373,77,422,62,471,53,511"/>
+<area shape="rect" id="Node000006" href="$classpip_1_1__vendor_1_1truststore_1_1__windows_1_1CERT__CHAIN__ELEMENT.html" title=" " alt="" coords="148,341,388,381"/>
+<area shape="poly" id="edge2142_Node000000_Node000006" title=" " alt="" coords="53,511,82,450,105,418,133,391,154,379,156,384,136,395,109,422,87,453,58,513"/>
+<area shape="rect" id="Node000007" href="$classpip_1_1__vendor_1_1truststore_1_1__windows_1_1CERT__CHAIN__ENGINE__CONFIG.html" title=" " alt="" coords="153,406,383,461"/>
+<area shape="poly" id="edge2143_Node000000_Node000007" title=" " alt="" coords="71,513,100,491,133,471,163,458,165,463,136,476,103,496,74,518"/>
+<area shape="rect" id="Node000008" href="$classpip_1_1__vendor_1_1truststore_1_1__windows_1_1CERT__CHAIN__PARA.html" title=" " alt="" coords="161,485,375,525"/>
+<area shape="poly" id="edge2144_Node000000_Node000008" title=" " alt="" coords="100,527,161,518,161,523,101,532"/>
+<area shape="rect" id="Node000009" href="$classpip_1_1__vendor_1_1truststore_1_1__windows_1_1CERT__CHAIN__POLICY__PARA.html" title=" " alt="" coords="135,549,401,589"/>
+<area shape="poly" id="edge2145_Node000000_Node000009" title=" " alt="" coords="101,542,135,547,134,553,100,548"/>
+<area shape="rect" id="Node000010" href="$classpip_1_1__vendor_1_1truststore_1_1__windows_1_1CERT__CHAIN__POLICY__STATUS.html" title=" " alt="" coords="155,614,381,669"/>
+<area shape="poly" id="edge2146_Node000000_Node000010" title=" " alt="" coords="74,557,103,579,136,599,165,611,163,616,133,604,100,583,71,561"/>
+<area shape="rect" id="Node000011" href="$classpip_1_1__vendor_1_1truststore_1_1__windows_1_1CERT__CONTEXT.html" title=" " alt="" coords="172,693,364,733"/>
+<area shape="poly" id="edge2147_Node000000_Node000011" title=" " alt="" coords="58,562,87,621,109,652,136,678,173,697,171,701,133,682,105,655,83,624,54,564"/>
+<area shape="rect" id="Node000012" href="$classpip_1_1__vendor_1_1truststore_1_1__windows_1_1CERT__ENHKEY__USAGE.html" title=" " alt="" coords="150,757,386,797"/>
+<area shape="poly" id="edge2148_Node000000_Node000012" title=" " alt="" coords="53,564,62,604,77,653,101,702,117,724,136,743,154,755,151,759,133,747,113,727,97,705,72,655,57,605,48,565"/>
+<area shape="rect" id="Node000013" href="$classpip_1_1__vendor_1_1truststore_1_1__windows_1_1CERT__SIMPLE__CHAIN.html" title=" " alt="" coords="155,821,381,861"/>
+<area shape="poly" id="edge2149_Node000000_Node000013" title=" " alt="" coords="50,564,55,615,68,681,79,716,94,749,113,780,136,807,156,821,153,825,133,811,108,784,89,752,74,718,63,683,50,616,45,564"/>
+<area shape="rect" id="Node000014" href="$classpip_1_1__vendor_1_1truststore_1_1__windows_1_1CERT__TRUST__STATUS.html" title=" " alt="" coords="153,885,383,925"/>
+<area shape="poly" id="edge2150_Node000000_Node000014" title=" " alt="" coords="53,564,64,636,82,728,107,816,121,849,137,871,155,885,152,889,133,875,116,852,102,817,77,730,59,637,48,564"/>
+<area shape="rect" id="Node000015" href="$classpip_1_1__vendor_1_1truststore_1_1__windows_1_1CERT__USAGE__MATCH.html" title=" " alt="" coords="153,949,383,989"/>
+<area shape="poly" id="edge2151_Node000000_Node000015" title=" " alt="" coords="52,563,61,648,78,760,103,867,119,908,137,936,155,949,151,954,133,939,114,910,98,868,72,761,56,649,47,564"/>
+<area shape="rect" id="Node000016" href="$classpip_1_1__vendor_1_1truststore_1_1__windows_1_1SSL__EXTRA__CERT__CHAIN__POLICY__PARA.html" title=" " alt="" coords="167,1014,369,1069"/>
+<area shape="poly" id="edge2152_Node000000_Node000016" title=" " alt="" coords="51,564,59,660,74,791,86,857,100,917,117,966,137,1000,151,1012,168,1022,165,1027,148,1017,133,1003,112,968,95,919,80,858,69,792,54,661,46,564"/>
+</map>

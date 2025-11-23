@@ -1,0 +1,37 @@
+<map id="pip._vendor.distlib.database.DistributionPath.get_distribution" name="pip._vendor.distlib.database.DistributionPath.get_distribution">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,149,237,189"/>
+<area shape="rect" id="Node000002" href="$classpip_1_1__vendor_1_1distlib_1_1database_1_1DistributionPath.html#a8765a5ab4e1571206e619608b13ce7e6" title=" " alt="" coords="285,177,525,217"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="238,177,272,181,271,186,237,183"/>
+<area shape="rect" id="Node000003" href="$classpip_1_1__vendor_1_1distlib_1_1database_1_1DistributionPath.html#a494115a6f67233269e152b17f28e499f" title=" " alt="" coords="573,149,831,189"/>
+<area shape="poly" id="edge19_Node000001_Node000003" title=" " alt="" coords="238,163,285,162,525,162,560,163,560,168,525,167,285,167,238,168"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="525,183,560,179,560,185,526,188"/>
+<area shape="rect" id="Node000004" href="$class__pytest_1_1__code_1_1code_1_1Code.html#a1dae55e90750fe77c7517f806a14d864" title=" " alt="" coords="879,5,1096,31"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="724,146,790,94,832,65,878,41,901,32,902,37,880,46,835,70,793,98,727,151"/>
+<area shape="rect" id="Node000005" href="$class__pytest_1_1__code_1_1code_1_1TracebackEntry.html#a5a88b9ae4623733566450a9e7d8387c0" title=" " alt="" coords="879,55,1095,95"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="758,146,878,105,903,97,905,102,880,110,759,151"/>
+<area shape="rect" id="Node000007" href="$class__pytest_1_1fixtures_1_1FixtureRequest.html#a6f6db59812d121b54cd67d5e434e1451" title=" " alt="" coords="901,119,1073,159"/>
+<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="831,153,887,147,888,152,831,158"/>
+<area shape="rect" id="Node000014" href="$class__pytest_1_1pytester_1_1Pytester.html#a403c804f74a87f5e5705774fa896cc1f" title=" " alt="" coords="879,184,1096,209"/>
+<area shape="poly" id="edge16_Node000003_Node000014" title=" " alt="" coords="831,179,865,182,865,187,831,184"/>
+<area shape="rect" id="Node000015" href="$classpip_1_1__internal_1_1models_1_1link_1_1Link.html#a30f454216dcb615e3ed986238490f180" title=" " alt="" coords="894,234,1081,274"/>
+<area shape="poly" id="edge17_Node000003_Node000015" title=" " alt="" coords="770,186,879,219,906,227,905,233,878,225,768,191"/>
+<area shape="rect" id="Node000016" href="$classpip_1_1__internal_1_1utils_1_1temp__dir_1_1TempDirectory.html#afe6b2d95c070c6570957de5696ff3a6e" title=" " alt="" coords="900,298,1075,338"/>
+<area shape="poly" id="edge18_Node000003_Node000016" title=" " alt="" coords="730,187,795,235,837,261,880,284,896,291,894,296,878,288,834,265,792,239,726,191"/>
+<area shape="rect" id="Node000006" href="$class__pytest_1_1__code_1_1code_1_1TracebackEntry.html#a8592e8aeeb3804602a1d6c85fc427f1b" title=" " alt="" coords="1144,23,1360,63"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="1095,60,1130,55,1130,61,1096,65"/>
+<area shape="rect" id="Node000008" href="$class__pytest_1_1fixtures_1_1FixtureRequest.html#acb5406ee9e8cf7147711b9314b6c951a" title=" " alt="" coords="1166,87,1338,127"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="1073,126,1152,117,1153,122,1074,132"/>
+<area shape="rect" id="Node000012" href="$class__pytest_1_1fixtures_1_1FixtureDef.html#a7631cdae842daae93780def0698acba2" title=" " alt="" coords="1166,151,1338,191"/>
+<area shape="poly" id="edge11_Node000007_Node000012" title=" " alt="" coords="1074,147,1153,157,1152,162,1073,152"/>
+<area shape="rect" id="Node000013" href="$classclick_1_1core_1_1Context.html#ab3b3b929f5b338f30a3b09983fa75cdf" title=" " alt="" coords="1161,216,1343,241"/>
+<area shape="poly" id="edge15_Node000007_Node000013" title=" " alt="" coords="1063,157,1097,170,1121,186,1145,201,1169,210,1168,215,1143,206,1118,191,1095,175,1061,162"/>
+<area shape="rect" id="Node000009" href="$class__pytest_1_1fixtures_1_1FixtureRequest.html#a64a9315c014e245479093a47300f696f" title=" " alt="" coords="1426,55,1598,95"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="1338,94,1412,85,1413,90,1339,99"/>
+<area shape="rect" id="Node000010" href="$class__pytest_1_1fixtures_1_1TopRequest.html#adf041dcc3200b0527c0fb9919da98ae9" title=" " alt="" coords="1409,119,1615,159"/>
+<area shape="poly" id="edge9_Node000008_Node000010" title=" " alt="" coords="1339,115,1395,122,1394,128,1338,121"/>
+<area shape="rect" id="Node000011" href="$class__pytest_1_1fixtures_1_1SubRequest.html#a297bfaf0428b1a1eb906f2ba567a48d5" title=" " alt="" coords="1408,183,1616,223"/>
+<area shape="poly" id="edge10_Node000008_Node000011" title=" " alt="" coords="1331,125,1361,137,1386,153,1409,169,1426,176,1424,181,1407,174,1383,158,1359,142,1329,130"/>
+<area shape="poly" id="edge12_Node000012_Node000009" title=" " alt="" coords="1329,149,1359,137,1383,121,1407,105,1424,98,1426,103,1409,110,1386,126,1361,142,1331,154"/>
+<area shape="poly" id="edge13_Node000012_Node000010" title=" " alt="" coords="1338,158,1394,151,1395,156,1339,163"/>
+<area shape="poly" id="edge14_Node000012_Node000011" title=" " alt="" coords="1339,179,1395,186,1394,192,1338,185"/>
+</map>

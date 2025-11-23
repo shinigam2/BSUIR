@@ -1,0 +1,36 @@
+<map id="click.shell_completion.ShellComplete.complete" name="click.shell_completion.ShellComplete.complete">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,261,208,301"/>
+<area shape="rect" id="Node000002" href="$classclick_1_1shell__completion_1_1ShellComplete.html#a9857ad8ced50533d4b0dc3702d52e6a0" title=" " alt="" coords="262,5,475,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="113,260,132,217,162,162,203,104,227,78,254,55,262,50,265,54,258,59,231,82,207,108,167,165,137,220,118,262"/>
+<area shape="rect" id="Node000003" href="$classclick_1_1shell__completion_1_1BashComplete.html#a7fff35a47443d8889637ccf817297a8e" title=" " alt="" coords="262,69,475,109"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="119,259,173,190,211,152,255,119,266,113,269,117,257,124,215,156,177,194,123,262"/>
+<area shape="rect" id="Node000004" href="$classclick_1_1shell__completion_1_1ZshComplete.html#a9219e973e2ba3415c43550238f763ce0" title=" " alt="" coords="262,133,475,173"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="132,259,187,221,255,183,273,175,275,180,257,188,190,225,135,263"/>
+<area shape="rect" id="Node000005" href="$classclick_1_1shell__completion_1_1FishComplete.html#add47c510d767d4d45d622ae50fa32a26" title=" " alt="" coords="262,197,475,237"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="189,259,272,238,274,243,190,264"/>
+<area shape="rect" id="Node000006" href="$classclick_1_1shell__completion_1_1ShellComplete.html#a7898bbe7501055a17092cd20af75a606" title=" " alt="" coords="256,261,481,301"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="208,279,242,279,242,284,208,284"/>
+<area shape="rect" id="Node000007" href="$classclick_1_1shell__completion_1_1BashComplete.html#ad78639fe4418d75a0f7132964d60a5fc" title=" " alt="" coords="256,325,481,365"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="190,299,274,319,272,325,189,304"/>
+<area shape="rect" id="Node000009" href="$classclick_1_1shell__completion_1_1ZshComplete.html#a365dbaedd504a36cbca935db8c0a6c49" title=" " alt="" coords="256,389,481,429"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="135,299,190,337,257,375,275,382,273,387,255,380,187,342,132,304"/>
+<area shape="rect" id="Node000010" href="$classclick_1_1shell__completion_1_1FishComplete.html#a4e797c97fc46c1483c1c2cac23bf6c45" title=" " alt="" coords="256,453,481,493"/>
+<area shape="poly" id="edge10_Node000001_Node000010" title=" " alt="" coords="123,300,177,369,215,407,257,439,269,445,266,450,255,444,211,411,173,372,119,303"/>
+<area shape="rect" id="Node000011" href="$classclick_1_1shell__completion_1_1ShellComplete.html#af74ce6b8b2fb4b2fae07f643c972e01c" title=" " alt="" coords="267,517,470,557"/>
+<area shape="poly" id="edge12_Node000001_Node000011" title=" " alt="" coords="118,300,137,343,167,398,207,455,231,481,258,503,265,508,262,513,254,507,227,485,203,458,162,401,132,345,113,303"/>
+<area shape="rect" id="Node000008" href="$namespaceclick_1_1shell__completion.html#a1a56730012272d776003c55312548b99" title=" " alt="" coords="529,389,728,429"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="451,363,534,383,533,389,450,368"/>
+<area shape="poly" id="edge9_Node000009_Node000008" title=" " alt="" coords="481,407,515,407,515,412,481,412"/>
+<area shape="poly" id="edge11_Node000010_Node000008" title=" " alt="" coords="450,451,533,430,534,435,451,456"/>
+<area shape="rect" id="Node000012" href="$namespaceclick_1_1shell__completion.html#add47a83fbd8e339d0d9ac022a6f7b0d3" title=" " alt="" coords="543,485,714,525"/>
+<area shape="poly" id="edge13_Node000011_Node000012" title=" " alt="" coords="470,522,530,515,530,520,471,528"/>
+<area shape="rect" id="Node000013" href="$namespaceclick_1_1shell__completion.html#aced53335cf69025bd4be32d657b72733" title=" " alt="" coords="543,549,714,589"/>
+<area shape="poly" id="edge14_Node000011_Node000013" title=" " alt="" coords="471,547,530,555,530,560,470,552"/>
+<area shape="rect" id="Node000014" href="$namespaceclick_1_1shell__completion.html#a9b38ac359f2d24e00b865840d2fad8a8" title=" " alt="" coords="776,485,967,525"/>
+<area shape="poly" id="edge15_Node000013_Node000014" title=" " alt="" coords="705,547,781,526,783,531,706,552"/>
+<area shape="rect" id="Node000015" href="$namespaceclick_1_1shell__completion.html#aa8396168bb2c3800aacfa8d53aaa028d" title=" " alt="" coords="786,549,957,589"/>
+<area shape="poly" id="edge16_Node000013_Node000015" title=" " alt="" coords="714,567,772,567,772,572,714,572"/>
+<area shape="rect" id="Node000016" href="$namespaceclick_1_1shell__completion.html#acd4855b5f35065e7629eb09dd4f9ee80" title=" " alt="" coords="1015,579,1185,619"/>
+<area shape="poly" id="edge18_Node000013_Node000016" title=" " alt="" coords="707,587,776,599,830,603,871,602,967,599,1001,598,1001,604,967,604,871,608,829,608,776,604,706,592"/>
+<area shape="poly" id="edge17_Node000015_Node000016" title=" " alt="" coords="957,578,1001,583,1001,589,956,583"/>
+</map>

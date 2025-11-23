@@ -1,0 +1,41 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" href="$classpip_1_1__vendor_1_1chardet_1_1charsetprober_1_1CharSetProber.html" title=" " alt="" coords="5,309,252,349"/>
+<area shape="rect" id="Node000001" href="$classpip_1_1__vendor_1_1chardet_1_1charsetgroupprober_1_1CharSetGroupProber.html" title=" " alt="" coords="300,53,584,93"/>
+<area shape="poly" id="edge807_Node000000_Node000001" title=" " alt="" coords="143,296,167,252,202,199,246,147,271,123,299,103,322,91,324,96,301,108,275,128,250,151,206,202,172,254,148,298"/>
+<area shape="rect" id="Node000004" href="$classpip_1_1__vendor_1_1chardet_1_1escprober_1_1EscCharSetProber.html" title=" " alt="" coords="331,117,553,157"/>
+<area shape="poly" id="edge810_Node000000_Node000004" title=" " alt="" coords="152,297,214,230,254,196,299,167,330,154,332,159,301,172,257,200,217,234,156,300"/>
+<area shape="rect" id="Node000005" href="$classpip_1_1__vendor_1_1chardet_1_1hebrewprober_1_1HebrewProber.html" title="General ideas of the Hebrew charset recognition ###." alt="" coords="319,181,565,221"/>
+<area shape="poly" id="edge811_Node000000_Node000005" title=" " alt="" coords="170,299,229,264,299,231,336,219,338,224,301,236,232,269,172,304"/>
+<area shape="rect" id="Node000006" href="$classpip_1_1__vendor_1_1chardet_1_1latin1prober_1_1Latin1Prober.html" title=" " alt="" coords="324,245,560,285"/>
+<area shape="poly" id="edge812_Node000000_Node000006" title=" " alt="" coords="240,304,343,283,344,288,241,309"/>
+<area shape="rect" id="Node000007" href="$classpip_1_1__vendor_1_1chardet_1_1macromanprober_1_1MacRomanProber.html" title=" " alt="" coords="307,309,577,349"/>
+<area shape="poly" id="edge813_Node000000_Node000007" title=" " alt="" coords="266,327,307,327,307,332,266,332"/>
+<area shape="rect" id="Node000008" href="$classpip_1_1__vendor_1_1chardet_1_1mbcharsetprober_1_1MultiByteCharSetProber.html" title=" " alt="" coords="308,373,576,413"/>
+<area shape="poly" id="edge814_Node000000_Node000008" title=" " alt="" coords="241,350,344,371,343,376,240,355"/>
+<area shape="rect" id="Node000017" href="$classpip_1_1__vendor_1_1chardet_1_1sbcharsetprober_1_1SingleByteCharSetProber.html" title=" " alt="" coords="311,437,573,477"/>
+<area shape="poly" id="edge823_Node000000_Node000017" title=" " alt="" coords="172,355,232,390,301,423,338,435,336,440,299,428,229,395,170,359"/>
+<area shape="rect" id="Node000018" href="$classpip_1_1__vendor_1_1chardet_1_1utf1632prober_1_1UTF1632Prober.html" title=" " alt="" coords="317,501,567,541"/>
+<area shape="poly" id="edge824_Node000000_Node000018" title=" " alt="" coords="156,358,217,424,257,458,301,487,328,499,326,504,299,492,254,463,214,428,152,362"/>
+<area shape="rect" id="Node000019" href="$classpip_1_1__vendor_1_1chardet_1_1utf8prober_1_1UTF8Prober.html" title=" " alt="" coords="329,565,555,605"/>
+<area shape="poly" id="edge825_Node000000_Node000019" title=" " alt="" coords="148,360,172,404,206,456,250,508,275,531,301,551,330,565,328,570,299,556,271,535,246,512,202,459,167,407,143,363"/>
+<area shape="rect" id="Node000002" href="$classpip_1_1__vendor_1_1chardet_1_1mbcsgroupprober_1_1MBCSGroupProber.html" title=" " alt="" coords="632,5,903,45"/>
+<area shape="poly" id="edge808_Node000001_Node000002" title=" " alt="" coords="591,49,631,43,632,48,592,54"/>
+<area shape="rect" id="Node000003" href="$classpip_1_1__vendor_1_1chardet_1_1sbcsgroupprober_1_1SBCSGroupProber.html" title=" " alt="" coords="635,69,900,109"/>
+<area shape="poly" id="edge809_Node000001_Node000003" title=" " alt="" coords="598,78,635,80,634,85,598,84"/>
+<area shape="rect" id="Node000009" href="$classpip_1_1__vendor_1_1chardet_1_1big5prober_1_1Big5Prober.html" title=" " alt="" coords="654,149,881,189"/>
+<area shape="poly" id="edge815_Node000008_Node000009" title=" " alt="" coords="578,363,582,359,597,341,604,322,605,281,607,240,614,219,630,199,652,184,655,188,634,203,619,222,612,241,611,282,609,323,602,343,586,363,581,367"/>
+<area shape="rect" id="Node000010" href="$classpip_1_1__vendor_1_1chardet_1_1cp949prober_1_1CP949Prober.html" title=" " alt="" coords="648,213,887,253"/>
+<area shape="poly" id="edge816_Node000008_Node000010" title=" " alt="" coords="576,364,582,359,593,348,600,337,605,313,612,288,619,275,630,263,649,251,652,256,634,267,623,278,616,290,611,314,605,339,597,352,586,363,579,368"/>
+<area shape="rect" id="Node000011" href="$classpip_1_1__vendor_1_1chardet_1_1eucjpprober_1_1EUCJPProber.html" title=" " alt="" coords="650,277,885,317"/>
+<area shape="poly" id="edge817_Node000008_Node000011" title=" " alt="" coords="562,367,583,359,607,343,631,327,664,315,666,320,633,332,609,348,585,364,564,372"/>
+<area shape="rect" id="Node000012" href="$classpip_1_1__vendor_1_1chardet_1_1euckrprober_1_1EUCKRProber.html" title=" " alt="" coords="650,341,885,381"/>
+<area shape="poly" id="edge818_Node000008_Node000012" title=" " alt="" coords="590,376,649,370,650,376,590,381"/>
+<area shape="rect" id="Node000013" href="$classpip_1_1__vendor_1_1chardet_1_1euctwprober_1_1EUCTWProber.html" title=" " alt="" coords="648,405,887,445"/>
+<area shape="poly" id="edge819_Node000008_Node000013" title=" " alt="" coords="590,405,648,411,647,416,590,411"/>
+<area shape="rect" id="Node000014" href="$classpip_1_1__vendor_1_1chardet_1_1gb2312prober_1_1GB2312Prober.html" title=" " alt="" coords="644,469,891,509"/>
+<area shape="poly" id="edge820_Node000008_Node000014" title=" " alt="" coords="564,415,585,423,609,439,633,455,666,467,664,472,631,460,607,444,583,428,562,420"/>
+<area shape="rect" id="Node000015" href="$classpip_1_1__vendor_1_1chardet_1_1johabprober_1_1JOHABProber.html" title=" " alt="" coords="650,533,885,573"/>
+<area shape="poly" id="edge821_Node000008_Node000015" title=" " alt="" coords="579,418,586,423,597,435,605,448,611,473,616,497,623,508,634,519,652,531,649,536,630,523,619,512,612,499,605,474,600,450,593,438,582,427,576,423"/>
+<area shape="rect" id="Node000016" href="$classpip_1_1__vendor_1_1chardet_1_1sjisprober_1_1SJISProber.html" title=" " alt="" coords="657,597,878,637"/>
+<area shape="poly" id="edge822_Node000008_Node000016" title=" " alt="" coords="581,419,586,423,602,443,609,464,611,505,612,545,619,565,634,583,658,600,655,604,630,587,614,567,607,546,605,505,604,465,597,446,582,427,578,423"/>
+</map>

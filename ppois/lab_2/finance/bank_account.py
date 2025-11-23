@@ -1,7 +1,3 @@
-"""
-Банковский счёт с поддержкой переводов.
-"""
-
 from finance.exceptions import InsufficientFundsError
 from finance.transaction import Transaction, TransactionType
 from logger import Logger
@@ -10,7 +6,10 @@ from typing import TYPE_CHECKING
 if TYPE_CHECKING:
     from finance.transaction import Transaction
 
-
+## @brief Банковский счёт с поддержкой финансовых операций и журналирования транзакций.
+#  @details Управляет балансом, позволяет вносить средства, снимать деньги и выполнять переводы.
+#  Ведёт полную историю транзакций (пополнение, снятие, перевод) и интегрируется с системой логирования.
+#  Поддерживает проверку активности счёта и контроль за остатком средств.
 class BankAccount:
     def __init__(self, account_number: str, balance: float = 0.0):
         if balance < 0:
@@ -55,7 +54,6 @@ class BankAccount:
             raise ValueError("Счёт не активен")
         self.withdraw(amount, description=f"Перевод на {other.account_number}", order_id=None)
         other.deposit(amount, description=f"Перевод от {self.account_number}", order_id=None)
-        # Общая транзакция перевода (опционально)
         tx = Transaction(
             amount=amount,
             transaction_type=TransactionType.TRANSFER,

@@ -1,0 +1,17 @@
+<map id="packaging.requirements.Requirement._iter_parts" name="packaging.requirements.Requirement._iter_parts">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,37,276,77"/>
+<area shape="rect" id="Node000002" href="$classpip_1_1__vendor_1_1pkg__resources_1_1Distribution.html#a07a4a573556bca72b2f386b697dba428" title=" " alt="" coords="353,5,551,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="276,41,339,34,340,40,276,46"/>
+<area shape="rect" id="Node000003" href="$classpip_1_1__internal_1_1req_1_1req__install_1_1InstallRequirement.html#acae90848c7cc902a1454d87d4697647b" title=" " alt="" coords="324,69,580,109"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="276,69,311,72,310,77,276,74"/>
+<area shape="rect" id="Node000004" href="$classpip_1_1__vendor_1_1pkg__resources_1_1VersionConflict.html#a6ae9d0b83045a7294313e29cace06632" title=" " alt="" coords="628,37,827,77"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="580,72,614,68,614,73,580,77"/>
+<area shape="rect" id="Node000007" href="$classpip_1_1__vendor_1_1pkg__resources_1_1DistributionNotFound.html#a40ac1d4e5309f609db879b1be96aaee9" title=" " alt="" coords="628,101,827,141"/>
+<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="580,102,614,106,614,111,580,107"/>
+<area shape="rect" id="Node000005" href="$class__pytest_1_1mark_1_1structures_1_1MarkDecorator.html#ab4999c45eec5ddbd26d29a7b58faca6b" title=" " alt="" coords="888,37,1069,77"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="827,55,874,55,874,60,827,60"/>
+<area shape="rect" id="Node000006" href="$classpip_1_1__vendor_1_1typing__extensions_1_1ParamSpec.html#af9c011d670deaf40c04ee9c1ae53259f" title=" " alt="" coords="875,101,1083,141"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="807,75,887,95,886,101,806,80"/>
+<area shape="poly" id="edge7_Node000007_Node000005" title=" " alt="" coords="806,99,886,78,887,83,807,104"/>
+<area shape="poly" id="edge8_Node000007_Node000006" title=" " alt="" coords="827,119,861,119,861,124,827,124"/>
+</map>

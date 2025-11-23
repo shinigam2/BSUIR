@@ -1,0 +1,23 @@
+<map id="jinja2.nodes.Literal" name="jinja2.nodes.Literal">
+<area shape="rect" id="Node000001" title=" " alt="" coords="691,104,837,129"/>
+<area shape="rect" id="Node000007" href="$classjinja2_1_1nodes_1_1Const.html" title=" " alt="" coords="912,5,1055,31"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="792,94,834,66,884,40,918,28,920,33,886,44,837,70,795,98"/>
+<area shape="rect" id="Node000008" href="$classjinja2_1_1nodes_1_1Dict.html" title=" " alt="" coords="918,55,1049,80"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="834,98,925,77,927,83,835,104"/>
+<area shape="rect" id="Node000009" href="$classjinja2_1_1nodes_1_1List.html" title=" " alt="" coords="919,104,1047,129"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="851,114,919,114,919,119,851,119"/>
+<area shape="rect" id="Node000010" href="$classjinja2_1_1nodes_1_1TemplateData.html" title=" " alt="" coords="885,153,1081,179"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="835,130,927,151,925,156,834,135"/>
+<area shape="rect" id="Node000011" href="$classjinja2_1_1nodes_1_1Tuple.html" title=" " alt="" coords="914,203,1053,228"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="795,135,837,163,886,189,920,200,918,205,884,194,834,168,792,140"/>
+<area shape="rect" id="Node000002" href="$classjinja2_1_1nodes_1_1Expr.html" title=" " alt="" coords="508,104,643,129"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="656,114,690,114,690,119,656,119"/>
+<area shape="rect" id="Node000003" href="$classjinja2_1_1nodes_1_1Node.html" title=" " alt="" coords="321,104,460,129"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="474,114,508,114,508,119,474,119"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="144,79,233,104"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="248,96,321,105,321,111,247,101"/>
+<area shape="rect" id="Node000005" href="$classjinja2_1_1nodes_1_1NodeType.html" title=" " alt="" coords="104,128,273,153"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="286,126,320,122,321,128,287,132"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="5,128,56,153"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="70,138,104,138,104,143,70,143"/>
+</map>

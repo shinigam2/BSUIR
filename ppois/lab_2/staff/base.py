@@ -1,7 +1,3 @@
-"""
-Базовый класс для всех работников ресторана.
-"""
-
 from abc import ABC, abstractmethod
 from typing import Optional
 from staff.exceptions import (
@@ -11,7 +7,11 @@ from staff.exceptions import (
     InvalidQualificationError
 )
 
-
+## @brief Абстрактный базовый класс для всех работников ресторана.
+#  @details Определяет общий интерфейс управления сменами, квалификацией и привязкой к ресторану.
+#  Поддерживает три уровня квалификации: junior, middle, senior.
+#  Обеспечивает валидацию состояния смены и логирование активности через ресторан.
+#  Конкретные роли (официант, повар и т.д.) должны реализовать абстрактные методы.
 class Worker(ABC):
     VALID_LEVELS = {"junior", "middle", "senior"}
 

@@ -1,0 +1,17 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" href="$classjinja2_1_1loaders_1_1BaseLoader.html" title=" " alt="" coords="5,169,196,195"/>
+<area shape="rect" id="Node000001" href="$classjinja2_1_1loaders_1_1ChoiceLoader.html" title=" " alt="" coords="249,5,452,31"/>
+<area shape="poly" id="edge683_Node000000_Node000001" title=" " alt="" coords="117,157,169,97,204,66,243,40,270,28,272,33,245,44,207,70,172,101,121,160"/>
+<area shape="rect" id="Node000002" href="$classjinja2_1_1loaders_1_1DictLoader.html" title=" " alt="" coords="259,55,443,80"/>
+<area shape="poly" id="edge684_Node000000_Node000002" title=" " alt="" coords="128,159,180,124,243,90,281,78,283,83,245,95,182,128,131,163"/>
+<area shape="rect" id="Node000003" href="$classjinja2_1_1loaders_1_1FileSystemLoader.html" title=" " alt="" coords="257,105,444,145"/>
+<area shape="poly" id="edge685_Node000000_Node000003" title=" " alt="" coords="170,164,262,142,264,147,171,169"/>
+<area shape="rect" id="Node000004" href="$classjinja2_1_1loaders_1_1FunctionLoader.html" title=" " alt="" coords="244,169,457,195"/>
+<area shape="poly" id="edge686_Node000000_Node000004" title=" " alt="" coords="210,179,244,179,244,185,210,185"/>
+<area shape="rect" id="Node000005" href="$classjinja2_1_1loaders_1_1ModuleLoader.html" title=" " alt="" coords="247,219,454,244"/>
+<area shape="poly" id="edge687_Node000000_Node000005" title=" " alt="" coords="180,195,286,216,285,221,178,200"/>
+<area shape="rect" id="Node000006" href="$classjinja2_1_1loaders_1_1PackageLoader.html" title=" " alt="" coords="245,268,456,293"/>
+<area shape="poly" id="edge688_Node000000_Node000006" title=" " alt="" coords="136,199,186,227,245,253,286,265,285,271,243,258,184,232,133,204"/>
+<area shape="rect" id="Node000007" href="$classjinja2_1_1loaders_1_1PrefixLoader.html" title=" " alt="" coords="253,317,448,343"/>
+<area shape="poly" id="edge689_Node000000_Node000007" title=" " alt="" coords="124,203,176,254,209,280,245,302,277,315,275,320,243,307,206,284,172,258,120,207"/>
+</map>

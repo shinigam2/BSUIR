@@ -1,0 +1,41 @@
+<map id="click.types.ParamType" name="click.types.ParamType">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,277,172,303"/>
+<area shape="rect" id="Node000002" href="$classclick_1_1types_1_1BoolParamType.html" title=" " alt="" coords="247,5,443,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="93,263,107,215,132,154,168,92,191,64,218,40,246,25,248,30,222,44,195,68,172,95,137,156,112,216,98,265"/>
+<area shape="rect" id="Node000003" href="$classclick_1_1types_1_1Choice.html" title=" " alt="" coords="275,55,415,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="97,263,114,224,139,176,174,129,195,107,219,89,246,76,275,68,276,73,247,81,221,94,199,111,178,132,144,179,118,226,102,265"/>
+<area shape="rect" id="Node000004" href="$classclick_1_1types_1_1CompositeParamType.html" title=" " alt="" coords="227,104,464,129"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="102,264,148,200,181,166,219,138,244,127,246,132,221,143,184,170,152,204,106,267"/>
+<area shape="rect" id="Node000006" href="$classclick_1_1types_1_1DateTime.html" title=" " alt="" coords="265,153,425,179"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="111,266,158,225,187,205,219,188,264,173,266,178,221,192,190,209,161,229,114,270"/>
+<area shape="rect" id="Node000007" href="$classclick_1_1types_1_1File.html" title=" " alt="" coords="286,203,405,228"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="130,269,219,237,285,222,286,227,221,242,132,274"/>
+<area shape="rect" id="Node000008" href="$classclick_1_1types_1_1FuncParamType.html" title=" " alt="" coords="247,252,444,277"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="185,278,246,272,246,277,186,283"/>
+<area shape="rect" id="Node000009" href="$classclick_1_1types_1_1Path.html" title=" " alt="" coords="283,301,407,327"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="186,296,283,306,283,311,185,302"/>
+<area shape="rect" id="Node000010" href="$classclick_1_1types_1_1StringParamType.html" title=" " alt="" coords="243,351,448,376"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="134,305,221,335,273,348,271,353,219,341,132,310"/>
+<area shape="rect" id="Node000011" href="$classclick_1_1types_1_1UUIDParameterType.html" title=" " alt="" coords="232,400,459,425"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="114,310,162,349,190,369,221,385,257,397,256,402,219,390,188,373,158,353,111,314"/>
+<area shape="rect" id="Node000012" href="$classclick_1_1types_1_1UnprocessedParamType.html" title=" " alt="" coords="220,449,471,475"/>
+<area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="107,313,153,375,185,408,221,434,250,447,248,452,219,439,181,412,148,378,102,316"/>
+<area shape="rect" id="Node000013" href="$classclick_1_1types_1_1__NumberParamTypeBase.html" title=" " alt="" coords="247,499,443,539"/>
+<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="102,314,120,352,145,398,180,445,222,484,248,498,245,503,218,488,176,448,141,401,115,355,97,317"/>
+<area shape="rect" id="Node000019" href="$classclick__completion_1_1DocumentedChoice.html" title=" " alt="" coords="236,563,455,603"/>
+<area shape="poly" id="edge20_Node000001_Node000019" title=" " alt="" coords="98,315,112,365,136,429,172,494,195,524,222,549,240,561,237,566,218,553,191,527,167,497,131,431,107,367,93,317"/>
+<area shape="rect" id="Node000005" href="$classclick_1_1types_1_1Tuple.html" title=" " alt="" coords="567,104,698,129"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="478,114,567,114,567,119,478,119"/>
+<area shape="rect" id="Node000014" href="$classclick_1_1types_1_1FloatParamType.html" title=" " alt="" coords="533,457,733,483"/>
+<area shape="poly" id="edge13_Node000013_Node000014" title=" " alt="" coords="456,498,558,480,559,485,457,503"/>
+<area shape="rect" id="Node000016" href="$classclick_1_1types_1_1IntParamType.html" title=" " alt="" coords="541,556,725,581"/>
+<area shape="poly" id="edge15_Node000013_Node000016" title=" " alt="" coords="457,536,559,553,558,559,456,541"/>
+<area shape="rect" id="Node000018" href="$classclick_1_1types_1_1__NumberRangeBase.html" title=" " alt="" coords="519,507,747,532"/>
+<area shape="poly" id="edge17_Node000013_Node000018" title=" " alt="" coords="457,517,519,517,519,522,457,522"/>
+<area shape="rect" id="Node000015" href="$classclick_1_1types_1_1FloatRange.html" title=" " alt="" coords="795,471,965,496"/>
+<area shape="poly" id="edge14_Node000014_Node000015" title=" " alt="" coords="746,473,795,476,794,481,746,479"/>
+<area shape="rect" id="Node000017" href="$classclick_1_1types_1_1IntRange.html" title=" " alt="" coords="803,532,957,557"/>
+<area shape="poly" id="edge16_Node000016_Node000017" title=" " alt="" coords="738,556,802,549,803,555,738,561"/>
+<area shape="poly" id="edge18_Node000018_Node000015" title=" " alt="" coords="734,502,794,493,795,498,734,507"/>
+<area shape="poly" id="edge19_Node000018_Node000017" title=" " alt="" coords="761,530,803,534,802,539,760,535"/>
+</map>

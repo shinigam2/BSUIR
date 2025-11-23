@@ -1,7 +1,3 @@
-"""
-Основной класс ресторана — центральная точка всей системы RMS.
-"""
-
 from typing import List, Optional
 from datetime import datetime
 from logger import Logger
@@ -9,7 +5,11 @@ from exceptions import SystemNotReadyError, InvalidOperationError, EntityNotFoun
 from orders.order import Order
 from orders.order import OrderStatus
 
-
+## @brief Основной класс ресторана — центральный компонент всей RMS.
+#  @details Управляет жизненным циклом ресторана (открытие/закрытие),
+#  координирует персонал, столики, бронирования, меню, заказы и инвентарь.
+#  Обеспечивает валидацию операций (например, запрет на работу в закрытом ресторане)
+#  и централизованное логирование всех значимых событий.
 class Restaurant:
     def __init__(self, name: str):
         if not name.strip():

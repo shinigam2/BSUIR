@@ -1,0 +1,42 @@
+<map id="pip._vendor.distlib.locators.Locator.get_project" name="pip._vendor.distlib.locators.Locator.get_project">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,221,207,261"/>
+<area shape="rect" id="Node000002" href="$classpip_1_1__vendor_1_1distlib_1_1locators_1_1Locator.html#ad2635a6a42c128cf108492e9cd33fb89" title=" " alt="" coords="270,5,471,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="117,220,169,143,208,100,253,62,277,48,280,53,256,66,212,104,173,147,121,223"/>
+<area shape="rect" id="Node000003" href="$classpip_1_1__vendor_1_1distlib_1_1locators_1_1PyPIRPCLocator.html#a82757ef1103a798a952ed399e8ddd30d" title=" " alt="" coords="565,97,772,137"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="147,219,197,197,254,177,330,159,408,144,551,125,552,130,409,149,331,164,255,183,199,202,149,224"/>
+<area shape="rect" id="Node000006" href="$classpip_1_1__vendor_1_1distlib_1_1locators_1_1PyPIJSONLocator.html#ab5b95d18130e47c0bedca04d7b010bf6" title=" " alt="" coords="562,33,775,73"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="128,219,183,177,217,155,254,136,328,109,405,88,548,62,549,68,406,94,329,114,256,141,220,159,186,181,132,223"/>
+<area shape="rect" id="Node000007" href="$classpip_1_1__vendor_1_1distlib_1_1locators_1_1SimpleScrapingLocator.html#a5782df290143d4a7d89d4e86d51ee1ea" title=" " alt="" coords="269,286,472,341"/>
+<area shape="poly" id="edge8_Node000001_Node000007" title=" " alt="" coords="181,259,258,280,256,285,180,264"/>
+<area shape="rect" id="Node000008" href="$classpip_1_1__vendor_1_1distlib_1_1locators_1_1DirectoryLocator.html#a50aee5862e0f1a433f60ffc0fbf37056" title=" " alt="" coords="264,221,477,261"/>
+<area shape="poly" id="edge9_Node000001_Node000008" title=" " alt="" coords="207,239,251,239,251,244,207,244"/>
+<area shape="rect" id="Node000014" href="$classpip_1_1__vendor_1_1distlib_1_1locators_1_1JSONLocator.html#a2ffa82f76de442f30729a4d6bf70db86" title=" " alt="" coords="568,161,769,201"/>
+<area shape="poly" id="edge17_Node000001_Node000014" title=" " alt="" coords="189,219,254,207,411,190,554,182,554,187,411,196,255,212,190,224"/>
+<area shape="rect" id="Node000015" href="$classpip_1_1__vendor_1_1distlib_1_1locators_1_1DistPathLocator.html#ad67855c697710f5be98b8726b6308554" title=" " alt="" coords="267,365,474,405"/>
+<area shape="poly" id="edge19_Node000001_Node000015" title=" " alt="" coords="130,260,185,306,219,330,256,351,272,358,269,363,253,356,216,334,182,310,127,264"/>
+<area shape="rect" id="Node000016" href="$classpip_1_1__vendor_1_1distlib_1_1locators_1_1AggregatingLocator.html#a780437b5716944400153562bc0008b8c" title=" " alt="" coords="255,429,487,469"/>
+<area shape="poly" id="edge20_Node000001_Node000016" title=" " alt="" coords="121,260,142,294,173,336,211,379,256,415,267,421,264,426,253,420,208,383,169,339,138,297,116,263"/>
+<area shape="rect" id="Node000017" href="$classpip_1_1__vendor_1_1distlib_1_1locators_1_1Locator.html#a2a2f7530c5f7c9c5d41d7d8e32852b66" title=" " alt="" coords="270,493,471,533"/>
+<area shape="poly" id="edge21_Node000001_Node000017" title=" " alt="" coords="116,261,134,306,163,365,204,427,229,455,256,479,264,484,261,489,253,483,225,459,200,430,159,368,129,308,111,263"/>
+<area shape="rect" id="Node000004" href="$classpip_1_1__vendor_1_1distlib_1_1locators_1_1Locator.html#a97d2acb96768ad287c61b69c1a5a7e4d" title=" " alt="" coords="851,97,1052,137"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="772,115,837,115,837,120,772,120"/>
+<area shape="rect" id="Node000005" href="$classpip_1_1__internal_1_1models_1_1link_1_1Link.html#a0086cb599d01ffeffa03c0c35ab85a42" title=" " alt="" coords="858,161,1045,201"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="758,135,850,156,849,161,757,140"/>
+<area shape="poly" id="edge6_Node000006_Node000004" title=" " alt="" coords="758,71,850,92,849,97,757,76"/>
+<area shape="poly" id="edge7_Node000006_Node000005" title=" " alt="" coords="777,69,804,83,821,99,829,116,837,132,852,147,861,153,858,157,849,151,833,135,825,118,816,102,801,88,774,74"/>
+<area shape="rect" id="Node000009" href="$classpip_1_1__vendor_1_1distlib_1_1locators_1_1Locator.html#a24b01c20de3d4b076b0470cdf40deb9d" title=" " alt="" coords="561,225,777,265"/>
+<area shape="poly" id="edge10_Node000008_Node000009" title=" " alt="" coords="477,240,547,241,547,246,477,245"/>
+<area shape="rect" id="Node000012" href="$classpip_1_1__vendor_1_1distlib_1_1locators_1_1Locator.html#af3d1050b221483c2b094ca9d351f0b83" title=" " alt="" coords="535,289,803,329"/>
+<area shape="poly" id="edge15_Node000008_Node000012" title=" " alt="" coords="460,259,568,284,567,289,458,264"/>
+<area shape="rect" id="Node000013" href="$classpip_1_1__vendor_1_1distlib_1_1locators_1_1DirectoryLocator.html#a6abfc1030dd76148c91ada954d626a9a" title=" " alt="" coords="553,353,784,393"/>
+<area shape="poly" id="edge16_Node000008_Node000013" title=" " alt="" coords="464,259,488,273,505,290,513,307,521,324,536,339,546,345,543,350,533,343,516,327,508,309,500,293,485,277,462,264"/>
+<area shape="poly" id="edge11_Node000009_Node000004" title=" " alt="" coords="775,224,801,211,816,196,825,181,833,164,849,147,858,142,861,146,852,151,837,167,829,183,821,200,804,216,778,229"/>
+<area shape="poly" id="edge14_Node000009_Node000005" title=" " alt="" coords="757,223,849,202,850,207,758,228"/>
+<area shape="rect" id="Node000010" href="$classpip_1_1__vendor_1_1distlib_1_1locators_1_1Locator.html#aba20247ae97e80311f45bbaba0787699" title=" " alt="" coords="851,225,1052,265"/>
+<area shape="poly" id="edge12_Node000009_Node000010" title=" " alt="" coords="777,243,837,243,837,248,777,248"/>
+<area shape="rect" id="Node000011" href="$classpip_1_1__vendor_1_1distlib_1_1locators_1_1Locator.html#ae04d50bdaa1d5d9f0c99834787111c74" title=" " alt="" coords="1100,225,1301,265"/>
+<area shape="poly" id="edge13_Node000010_Node000011" title=" " alt="" coords="1052,243,1086,243,1086,248,1052,248"/>
+<area shape="poly" id="edge18_Node000014_Node000005" title=" " alt="" coords="770,179,844,179,844,184,770,184"/>
+<area shape="rect" id="Node000018" href="$classpip_1_1__vendor_1_1distlib_1_1locators_1_1Locator.html#abc5864a47e4cb8c481f44eb1a72f565c" title=" " alt="" coords="568,493,769,533"/>
+<area shape="poly" id="edge22_Node000017_Node000018" title=" " alt="" coords="472,511,554,511,554,516,472,516"/>
+</map>

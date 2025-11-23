@@ -1,0 +1,94 @@
+<map id="pip._vendor.platformdirs.unix.Unix.site_config_dir" name="pip._vendor.platformdirs.unix.Unix.site_config_dir">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,486,223,526"/>
+<area shape="rect" id="Node000002" href="$classpip_1_1__vendor_1_1platformdirs_1_1unix_1_1Unix.html#abd65c1d2b7dddc9c42fc81cb4c226232" title=" " alt="" coords="271,486,488,526"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="223,503,257,503,257,509,223,509"/>
+<area shape="rect" id="Node000003" href="$classpip_1_1__vendor_1_1platformdirs_1_1api_1_1PlatformDirsABC.html#ae786f3f45abba6f0a283b9ccbc98e626" title=" " alt="" coords="536,479,757,533"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="488,503,522,503,522,509,488,509"/>
+<area shape="rect" id="Node000004" href="$classpip_1_1__vendor_1_1platformdirs_1_1api_1_1PlatformDirsABC.html#a29de7ba7c016ce3bbf3a4b686fc0c8d0" title=" " alt="" coords="860,5,1069,60"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="647,478,656,397,666,345,680,287,700,228,727,170,761,116,804,69,823,55,846,45,848,49,826,60,807,73,765,119,732,173,705,230,685,289,671,346,661,398,652,479"/>
+<area shape="rect" id="Node000005" href="$classpackaging_1_1specifiers_1_1Specifier.html#a362b16f4c6f1f24b6b20b59b35d4689e" title=" " alt="" coords="832,84,1097,109"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="648,478,659,405,685,307,705,255,731,205,764,159,804,120,818,110,821,115,807,124,768,163,735,208,710,257,690,309,664,406,653,479"/>
+<area shape="rect" id="Node000006" href="$classpip_1_1__internal_1_1metadata_1_1base_1_1BaseDistribution.html#af4024115351223c1472e72e4c17da2fc" title=" " alt="" coords="860,134,1069,174"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="650,478,666,416,695,336,715,294,740,253,769,216,804,184,824,171,846,162,848,167,826,176,807,188,773,220,744,256,720,297,700,338,671,418,656,479"/>
+<area shape="rect" id="Node000007" href="$classpip_1_1__internal_1_1metadata_1_1importlib_1_1__dists_1_1Distribution.html#abd95316132f93c875260264dd5ae2513" title=" " alt="" coords="846,198,1083,238"/>
+<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="654,477,673,427,704,365,748,301,774,272,804,248,832,233,834,237,807,252,778,276,752,304,709,367,678,429,659,479"/>
+<area shape="rect" id="Node000008" href="$classpip_1_1__internal_1_1metadata_1_1pkg__resources_1_1Distribution.html#ac83e189aa08d2465284bb5d465190dde" title=" " alt="" coords="853,262,1077,302"/>
+<area shape="poly" id="edge7_Node000003_Node000008" title=" " alt="" coords="660,477,683,439,715,394,756,349,804,312,838,296,841,301,807,316,760,353,719,397,687,442,665,480"/>
+<area shape="rect" id="Node000009" href="$classpip_1_1__internal_1_1resolution_1_1resolvelib_1_1base_1_1Candidate.html#a9c16dfa9e4f9aefc73ba5e64b22a8475" title=" " alt="" coords="825,326,1104,366"/>
+<area shape="poly" id="edge8_Node000003_Node000009" title=" " alt="" coords="672,476,729,424,765,398,804,376,822,368,824,373,807,380,768,402,732,428,675,480"/>
+<area shape="rect" id="Node000010" href="$classpip_1_1__internal_1_1resolution_1_1resolvelib_1_1candidates_1_1__InstallRequirementBackedCandidate.html#a4f4a974e66da6155fd19dedc8149f7a9" title=" " alt="" coords="805,390,1124,430"/>
+<area shape="poly" id="edge9_Node000003_Node000010" title=" " alt="" coords="707,476,805,439,837,431,839,436,806,445,709,481"/>
+<area shape="rect" id="Node000014" href="$classpip_1_1__internal_1_1resolution_1_1resolvelib_1_1candidates_1_1AlreadyInstalledCandidate.html#a00f06d15e6d65f9278521c4818effeef" title=" " alt="" coords="805,454,1124,494"/>
+<area shape="poly" id="edge13_Node000003_Node000014" title=" " alt="" coords="757,492,791,489,792,494,758,498"/>
+<area shape="rect" id="Node000015" href="$classpip_1_1__internal_1_1resolution_1_1resolvelib_1_1candidates_1_1ExtrasCandidate.html#afd11c944b3a60218acccf10656b4c59e" title=" " alt="" coords="805,518,1124,558"/>
+<area shape="poly" id="edge15_Node000003_Node000015" title=" " alt="" coords="758,514,792,518,791,523,757,520"/>
+<area shape="rect" id="Node000016" href="$classpip_1_1__internal_1_1resolution_1_1resolvelib_1_1candidates_1_1RequiresPythonCandidate.html#a2ec46fa71f2669b413ba5b9943c19dfc" title=" " alt="" coords="805,582,1124,622"/>
+<area shape="poly" id="edge16_Node000003_Node000016" title=" " alt="" coords="709,531,806,567,839,576,837,581,805,573,707,536"/>
+<area shape="rect" id="Node000017" href="$classpip_1_1__vendor_1_1packaging_1_1specifiers_1_1__IndividualSpecifier.html#a5f58dee6bcf78651ae53becf5ee2f682" title=" " alt="" coords="846,646,1083,686"/>
+<area shape="poly" id="edge17_Node000003_Node000017" title=" " alt="" coords="675,532,732,584,768,610,806,632,834,642,832,647,804,636,765,614,729,588,672,536"/>
+<area shape="rect" id="Node000018" href="$classpip_1_1__vendor_1_1pkg__resources_1_1Distribution.html#a783cf8eb18dd829ab29f7d5d44185374" title=" " alt="" coords="865,710,1064,750"/>
+<area shape="poly" id="edge18_Node000003_Node000018" title=" " alt="" coords="665,532,687,570,719,615,760,659,807,696,853,715,851,720,804,700,756,663,715,618,683,573,660,535"/>
+<area shape="rect" id="Node000019" href="$classpip_1_1__vendor_1_1urllib3_1_1contrib_1_1pyopenssl_1_1WrappedSocket.html#a87d465579dce4c65898d6b9fb49280d7" title=" " alt="" coords="832,774,1097,814"/>
+<area shape="poly" id="edge19_Node000003_Node000019" title=" " alt="" coords="659,533,678,583,709,645,752,708,778,736,807,760,821,768,818,773,804,764,774,740,748,711,704,647,673,585,654,535"/>
+<area shape="rect" id="Node000021" href="$classpip_1_1__vendor_1_1urllib3_1_1contrib_1_1securetransport_1_1WrappedSocket.html#accb4ff03401dc8f1355a29ed9da90101" title=" " alt="" coords="814,838,1115,878"/>
+<area shape="poly" id="edge21_Node000003_Node000021" title=" " alt="" coords="656,533,671,594,700,674,720,715,744,756,773,792,807,824,814,829,811,833,804,828,769,796,740,759,715,718,695,676,666,596,650,534"/>
+<area shape="rect" id="Node000023" href="$classpip_1_1__vendor_1_1urllib3_1_1util_1_1ssltransport_1_1SSLTransport.html#ac87ccb5563ce5ed172b1397afcbadd69" title=" " alt="" coords="839,902,1091,942"/>
+<area shape="poly" id="edge23_Node000003_Node000023" title=" " alt="" coords="653,533,665,605,691,702,711,753,736,803,768,849,807,888,827,901,824,906,804,892,764,852,732,806,706,755,686,704,660,606,648,534"/>
+<area shape="rect" id="Node000024" href="$classpip_1_1__vendor_1_1distro_1_1distro_1_1LinuxDistribution.html#a35f4d1557d49774f4cb5c3f52fca0676" title=" " alt="" coords="872,1073,1057,1113"/>
+<area shape="poly" id="edge24_Node000003_Node000024" title=" " alt="" coords="655,533,671,610,701,717,745,838,774,897,808,952,833,985,863,1015,922,1063,919,1067,860,1019,829,989,803,956,770,900,741,840,696,719,666,611,650,534"/>
+<area shape="rect" id="Node000011" href="$classpip_1_1__vendor_1_1pkg__resources_1_1VersionConflict.html#a7fa47ad16b5d2c05a357fb42fc4d595d" title=" " alt="" coords="1181,422,1380,462"/>
+<area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="1124,423,1168,428,1167,433,1124,429"/>
+<area shape="rect" id="Node000012" href="$class__pytest_1_1mark_1_1structures_1_1MarkDecorator.html#ab4999c45eec5ddbd26d29a7b58faca6b" title=" " alt="" coords="1467,390,1649,430"/>
+<area shape="poly" id="edge11_Node000011_Node000012" title=" " alt="" coords="1380,428,1453,419,1454,425,1381,433"/>
+<area shape="rect" id="Node000013" href="$classpip_1_1__vendor_1_1typing__extensions_1_1ParamSpec.html#af9c011d670deaf40c04ee9c1ae53259f" title=" " alt="" coords="1454,454,1662,494"/>
+<area shape="poly" id="edge12_Node000011_Node000013" title=" " alt="" coords="1381,451,1441,458,1440,463,1380,456"/>
+<area shape="poly" id="edge14_Node000014_Node000011" title=" " alt="" coords="1124,455,1167,451,1168,456,1124,461"/>
+<area shape="rect" id="Node000020" href="$classpip_1_1__vendor_1_1urllib3_1_1response_1_1HTTPResponse.html#a9002314624685de3bbf9b84bdc87fef8" title=" " alt="" coords="1176,774,1385,814"/>
+<area shape="poly" id="edge20_Node000019_Node000020" title=" " alt="" coords="1098,791,1162,791,1162,797,1098,797"/>
+<area shape="rect" id="Node000022" href="$class__pytest_1_1monkeypatch_1_1MonkeyPatch.html#a0e783ded6ed8fd7d3dadfafe54c297df" title=" " alt="" coords="1172,838,1389,878"/>
+<area shape="poly" id="edge22_Node000021_Node000022" title=" " alt="" coords="1116,855,1158,855,1158,861,1116,861"/>
+<area shape="rect" id="Node000025" href="$classpip_1_1__vendor_1_1distro_1_1distro_1_1LinuxDistribution.html#a8404778baba4655c22b5d74dea4550c4" title=" " alt="" coords="2252,1032,2435,1087"/>
+<area shape="poly" id="edge25_Node000024_Node000025" title=" " alt="" coords="992,1070,1069,1019,1119,992,1171,970,1276,937,1360,920,1446,914,1557,913,1851,913,1952,908,2032,903,2070,904,2110,909,2154,920,2205,938,2236,954,2265,975,2312,1019,2308,1023,2262,979,2233,959,2203,943,2153,925,2109,914,2070,909,2032,908,1952,914,1851,918,1557,918,1447,919,1361,925,1277,942,1173,975,1121,997,1072,1024,994,1075"/>
+<area shape="rect" id="Node000026" href="$classpip_1_1__vendor_1_1distro_1_1distro_1_1LinuxDistribution.html#a69a78e152aeaccb753c30d3cf86c5686" title=" " alt="" coords="1467,1176,1649,1231"/>
+<area shape="poly" id="edge26_Node000024_Node000026" title=" " alt="" coords="1003,1110,1079,1147,1125,1165,1173,1179,1245,1193,1318,1201,1453,1205,1453,1210,1318,1206,1244,1198,1171,1185,1124,1170,1077,1152,1000,1115"/>
+<area shape="rect" id="Node000029" href="$classpip_1_1__vendor_1_1distro_1_1distro_1_1LinuxDistribution.html#aec57d97b3bd82778371db7afa1d5b877" title=" " alt="" coords="1189,1130,1372,1170"/>
+<area shape="poly" id="edge30_Node000024_Node000029" title=" " alt="" coords="1058,1107,1176,1128,1175,1134,1057,1112"/>
+<area shape="rect" id="Node000030" href="$classpip_1_1__vendor_1_1distro_1_1distro_1_1LinuxDistribution.html#a3e181ce742dc66ccfcf15ef2d404861c" title=" " alt="" coords="1437,1101,1679,1141"/>
+<area shape="poly" id="edge45_Node000024_Node000030" title=" " alt="" coords="1058,1094,1424,1112,1424,1117,1058,1100"/>
+<area shape="rect" id="Node000034" href="$classpip_1_1__vendor_1_1distro_1_1distro_1_1LinuxDistribution.html#a968f52bb8dde8bdf6141e68c66dfa779" title=" " alt="" coords="1439,1258,1677,1298"/>
+<area shape="poly" id="edge46_Node000024_Node000034" title=" " alt="" coords="995,1111,1073,1161,1122,1187,1173,1209,1236,1229,1302,1244,1426,1264,1425,1269,1300,1249,1235,1234,1171,1214,1120,1192,1070,1165,992,1115"/>
+<area shape="rect" id="Node000037" href="$classpip_1_1__vendor_1_1distro_1_1distro_1_1LinuxDistribution.html#a41ed985a34cdca25cac350af802e86d4" title=" " alt="" coords="1452,962,1664,1002"/>
+<area shape="poly" id="edge50_Node000024_Node000037" title=" " alt="" coords="1000,1070,1077,1033,1124,1015,1171,1001,1239,988,1309,980,1438,975,1439,981,1309,985,1240,993,1173,1006,1125,1020,1079,1038,1003,1075"/>
+<area shape="rect" id="Node000040" href="$classpip_1_1__vendor_1_1distro_1_1distro_1_1LinuxDistribution.html#af76abe2ec871ec06a5c2c4a311be86f4" title=" " alt="" coords="1189,1295,1372,1335"/>
+<area shape="poly" id="edge43_Node000024_Node000040" title=" " alt="" coords="986,1111,1063,1189,1116,1234,1173,1274,1200,1288,1197,1292,1171,1279,1112,1239,1059,1193,982,1115"/>
+<area shape="rect" id="Node000041" href="$classpip_1_1__vendor_1_1distro_1_1distro_1_1LinuxDistribution.html#ac8a698476164f2b6082683e73939943f" title=" " alt="" coords="1173,1015,1389,1055"/>
+<area shape="poly" id="edge47_Node000024_Node000041" title=" " alt="" coords="1057,1073,1159,1055,1159,1060,1058,1079"/>
+<area shape="rect" id="Node000027" href="$classpip_1_1__vendor_1_1distro_1_1distro_1_1LinuxDistribution.html#a5003f69f1494a495c6fdca7f1e0ef614" title=" " alt="" coords="1759,1176,1941,1231"/>
+<area shape="poly" id="edge27_Node000026_Node000027" title=" " alt="" coords="1650,1201,1745,1201,1745,1206,1650,1206"/>
+<area shape="rect" id="Node000028" href="$classpip_1_1__vendor_1_1distro_1_1distro_1_1LinuxDistribution.html#a98b0e561a03c49cb212e45d505034cde" title=" " alt="" coords="2021,1176,2204,1231"/>
+<area shape="poly" id="edge28_Node000027_Node000028" title=" " alt="" coords="1942,1201,2008,1201,2008,1206,1942,1206"/>
+<area shape="poly" id="edge29_Node000028_Node000025" title=" " alt="" coords="2179,1174,2203,1161,2253,1128,2298,1093,2301,1097,2256,1132,2205,1166,2182,1178"/>
+<area shape="poly" id="edge31_Node000029_Node000026" title=" " alt="" coords="1373,1165,1454,1181,1453,1186,1372,1170"/>
+<area shape="poly" id="edge32_Node000029_Node000030" title=" " alt="" coords="1372,1138,1423,1132,1423,1138,1373,1143"/>
+<area shape="poly" id="edge36_Node000029_Node000034" title=" " alt="" coords="1312,1168,1369,1205,1438,1241,1464,1251,1463,1256,1436,1246,1366,1209,1309,1173"/>
+<area shape="poly" id="edge39_Node000029_Node000037" title=" " alt="" coords="1314,1127,1511,1007,1514,1011,1317,1132"/>
+<area shape="rect" id="Node000031" href="$classpip_1_1__vendor_1_1distro_1_1distro_1_1LinuxDistribution.html#a188d17e6df978b036353f89eda0aa082" title=" " alt="" coords="1759,1093,1941,1148"/>
+<area shape="poly" id="edge33_Node000030_Node000031" title=" " alt="" coords="1679,1118,1745,1118,1745,1123,1679,1123"/>
+<area shape="rect" id="Node000032" href="$classpip_1_1__vendor_1_1distro_1_1distro_1_1LinuxDistribution.html#ab4b728cab05eb7f525d366f3649c70d9" title=" " alt="" coords="2021,1097,2204,1152"/>
+<area shape="poly" id="edge34_Node000031_Node000032" title=" " alt="" coords="1942,1119,2008,1120,2008,1126,1941,1125"/>
+<area shape="rect" id="Node000033" href="$classpip_1_1__vendor_1_1distro_1_1distro_1_1LinuxDistribution.html#a7762ce890a6c27d71b4d84ab5e05b6bc" title=" " alt="" coords="2021,1033,2204,1073"/>
+<area shape="poly" id="edge35_Node000031_Node000033" title=" " alt="" coords="1941,1094,2021,1074,2022,1079,1942,1100"/>
+<area shape="rect" id="Node000035" href="$classpip_1_1__vendor_1_1distro_1_1distro_1_1LinuxDistribution.html#a01ae8767860f2218e09a753a47cafb62" title=" " alt="" coords="1727,1261,1973,1301"/>
+<area shape="poly" id="edge37_Node000034_Node000035" title=" " alt="" coords="1677,1276,1713,1277,1713,1282,1677,1282"/>
+<area shape="rect" id="Node000036" href="$classpip_1_1__vendor_1_1distro_1_1distro_1_1LinuxDistribution.html#af17229f92b42bcdcdffec2c0d224b1bd" title=" " alt="" coords="2021,1255,2204,1309"/>
+<area shape="poly" id="edge38_Node000035_Node000036" title=" " alt="" coords="1973,1279,2008,1279,2008,1284,1973,1284"/>
+<area shape="rect" id="Node000038" href="$classpip_1_1__vendor_1_1distro_1_1distro_1_1LinuxDistribution.html#aac5c370b1a5afee5c7cbcf07ed3c00b7" title=" " alt="" coords="1739,962,1961,1002"/>
+<area shape="poly" id="edge40_Node000037_Node000038" title=" " alt="" coords="1664,979,1726,979,1726,985,1664,985"/>
+<area shape="poly" id="edge42_Node000038_Node000033" title=" " alt="" coords="1926,999,2025,1026,2024,1032,1924,1005"/>
+<area shape="rect" id="Node000039" href="$classpip_1_1__vendor_1_1distro_1_1distro_1_1LinuxDistribution.html#a92534f55985db80aff982ccd8f5f414b" title=" " alt="" coords="2021,953,2204,1008"/>
+<area shape="poly" id="edge41_Node000038_Node000039" title=" " alt="" coords="1961,979,2008,979,2008,984,1961,984"/>
+<area shape="poly" id="edge44_Node000040_Node000034" title=" " alt="" coords="1372,1300,1425,1293,1426,1298,1373,1306"/>
+<area shape="rect" id="Node000042" href="$classpip_1_1__vendor_1_1distro_1_1distro_1_1LinuxDistribution.html#ab596cc5596e3e0464ee7b16c90507236" title=" " alt="" coords="1739,1027,1961,1067"/>
+<area shape="poly" id="edge48_Node000041_Node000042" title=" " alt="" coords="1389,1035,1725,1042,1724,1047,1389,1040"/>
+<area shape="poly" id="edge49_Node000042_Node000033" title=" " alt="" coords="1962,1047,2007,1048,2007,1053,1962,1052"/>
+</map>

@@ -1,12 +1,10 @@
-"""
-Финансовая транзакция. неизменяемая запись о переводе средств.
-"""
-
 from datetime import datetime
 from enum import Enum
 from typing import Optional
 
 
+## @brief Типы финансовых транзакций.
+#  @details Перечисление поддерживаемых операций: перевод, пополнение, снятие и оплата заказа.
 class TransactionType(Enum):
     TRANSFER = "перевод"
     DEPOSIT = "пополнение"
@@ -14,6 +12,10 @@ class TransactionType(Enum):
     PAYMENT = "оплата заказа"
 
 
+## @brief Финансовая транзакция — неизменяемая запись о движении средств.
+#  @details Содержит сумму, тип операции, счёт-источник, счёт-получатель, 
+#  идентификатор заказа (если применимо), описание и временную метку.
+#  Используется для аудита и журналирования всех финансовых операций в системе.
 class Transaction:
     def __init__(
         self,
@@ -27,7 +29,7 @@ class Transaction:
         if amount <= 0:
             raise ValueError("Сумма транзакции должна быть положительной")
         
-        self.id = id(self)  # в продакшене — UUID
+        self.id = id(self)
         self.amount = amount
         self.type = transaction_type
         self.from_account = from_account

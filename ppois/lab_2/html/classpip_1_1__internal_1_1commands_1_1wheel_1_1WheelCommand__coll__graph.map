@@ -1,0 +1,17 @@
+<map id="pip._internal.commands.wheel.WheelCommand" name="pip._internal.commands.wheel.WheelCommand">
+<area shape="rect" id="Node000001" title=" " alt="" coords="1221,104,1448,144"/>
+<area shape="rect" id="Node000002" href="$classpip_1_1__internal_1_1cli_1_1req__command_1_1RequirementCommand.html" title=" " alt="" coords="923,69,1172,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1186,103,1221,108,1221,113,1185,109"/>
+<area shape="rect" id="Node000003" href="$classpip_1_1__internal_1_1cli_1_1req__command_1_1IndexGroupCommand.html" title=" " alt="" coords="633,68,873,108"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="887,86,922,86,922,91,887,91"/>
+<area shape="rect" id="Node000004" href="$classpip_1_1__internal_1_1cli_1_1base__command_1_1Command.html" title=" " alt="" coords="376,69,541,109"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="555,86,633,86,633,91,555,92"/>
+<area shape="rect" id="Node000005" href="$classpip_1_1__internal_1_1cli_1_1command__context_1_1CommandContextMixIn.html" title=" " alt="" coords="5,27,241,67"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="255,61,376,76,375,82,255,66"/>
+<area shape="rect" id="Node000007" href="$classpip_1_1__internal_1_1cli_1_1req__command_1_1SessionCommandMixin.html" title=" " alt="" coords="333,5,584,45"/>
+<area shape="poly" id="edge7_Node000007_Node000005" title=" " alt="" coords="255,36,333,31,333,36,255,41"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="104,102,143,127"/>
+<area shape="poly" id="edge8_Node000001_Node000006" title=" " alt="" coords="157,117,288,134,372,141,457,144,1049,144,1137,141,1221,134,1221,140,1137,146,1049,149,457,149,372,146,287,139,156,122"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="156,110,376,93,376,98,157,115"/>
+<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="567,46,659,65,658,71,566,51"/>
+</map>

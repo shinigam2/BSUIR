@@ -1,0 +1,15 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" href="$class__pytest_1_1mark_1_1structures_1_1MarkDecorator.html" title=" " alt="" coords="5,165,187,205"/>
+<area shape="rect" id="Node000001" href="$class__pytest_1_1mark_1_1structures_1_1__FilterwarningsMarkDecorator.html" title=" " alt="" coords="235,5,453,45"/>
+<area shape="poly" id="edge201_Node000000_Node000001" title=" " alt="" coords="121,153,170,103,200,77,233,55,259,43,261,48,236,60,204,81,173,107,125,156"/>
+<area shape="rect" id="Node000002" href="$class__pytest_1_1mark_1_1structures_1_1__ParametrizeMarkDecorator.html" title=" " alt="" coords="242,69,446,109"/>
+<area shape="poly" id="edge202_Node000000_Node000002" title=" " alt="" coords="147,157,234,119,269,107,270,112,236,124,149,162"/>
+<area shape="rect" id="Node000003" href="$class__pytest_1_1mark_1_1structures_1_1__SkipMarkDecorator.html" title=" " alt="" coords="253,133,435,173"/>
+<area shape="poly" id="edge203_Node000000_Node000003" title=" " alt="" coords="200,169,253,162,254,168,201,175"/>
+<area shape="rect" id="Node000004" href="$class__pytest_1_1mark_1_1structures_1_1__SkipifMarkDecorator.html" title=" " alt="" coords="253,197,435,237"/>
+<area shape="poly" id="edge204_Node000000_Node000004" title=" " alt="" coords="201,196,254,203,253,208,200,201"/>
+<area shape="rect" id="Node000005" href="$class__pytest_1_1mark_1_1structures_1_1__UsefixturesMarkDecorator.html" title=" " alt="" coords="244,261,444,301"/>
+<area shape="poly" id="edge205_Node000000_Node000005" title=" " alt="" coords="149,209,236,247,270,259,269,264,234,252,147,214"/>
+<area shape="rect" id="Node000006" href="$class__pytest_1_1mark_1_1structures_1_1__XfailMarkDecorator.html" title=" " alt="" coords="253,325,435,365"/>
+<area shape="poly" id="edge206_Node000000_Node000006" title=" " alt="" coords="125,214,173,264,204,289,236,311,261,323,259,328,233,316,200,294,170,268,121,218"/>
+</map>

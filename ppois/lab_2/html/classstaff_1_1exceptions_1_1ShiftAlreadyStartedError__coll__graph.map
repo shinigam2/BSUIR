@@ -1,0 +1,7 @@
+<map id="staff.exceptions.ShiftAlreadyStartedError" name="staff.exceptions.ShiftAlreadyStartedError">
+<area shape="rect" id="Node000001" title="Исключение: попытка начать смену, когда она уже начата." alt="" coords="5,152,215,192"/>
+<area shape="rect" id="Node000002" href="$classexceptions_1_1RestaurantError.html" title="Базовое исключение для всей системы управления рестораном." alt="" coords="11,79,209,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="113,118,113,152,107,152,107,118"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="67,5,153,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="113,44,113,79,107,79,107,44"/>
+</map>
